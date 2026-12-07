@@ -1,0 +1,2298 @@
+year,state,drug,generic,claims,spending,beneficiaries
+2019,NJ,Adlyxin,Lixisenatide,43.0,38918.67,
+2019,US,Adlyxin,Lixisenatide,73.0,60595.43,25.0
+2019,AK,Bydureon,Exenatide Microspheres,429.0,452928.5,90.0
+2019,AL,Bydureon,Exenatide Microspheres,4197.0,4011959.7,959.0
+2019,AR,Bydureon,Exenatide Microspheres,3098.0,2685120.32,605.0
+2019,AZ,Bydureon,Exenatide Microspheres,4687.0,4758578.18,1118.0
+2019,CA,Bydureon,Exenatide Microspheres,25022.0,23641686.14,5293.0
+2019,CO,Bydureon,Exenatide Microspheres,4358.0,4672955.72,1020.0
+2019,CT,Bydureon,Exenatide Microspheres,2381.0,2340584.34,471.0
+2019,DC,Bydureon,Exenatide Microspheres,738.0,616157.1,162.0
+2019,DE,Bydureon,Exenatide Microspheres,928.0,1021441.94,246.0
+2019,FL,Bydureon,Exenatide Microspheres,15137.0,15657945.1,3607.0
+2019,GA,Bydureon,Exenatide Microspheres,8394.0,8043536.48,1861.0
+2019,HI,Bydureon,Exenatide Microspheres,485.0,545587.5599999999,124.0
+2019,IA,Bydureon,Exenatide Microspheres,4781.0,4119787.5500000003,878.0
+2019,ID,Bydureon,Exenatide Microspheres,2239.0,2007505.4600000002,451.0
+2019,IL,Bydureon,Exenatide Microspheres,10022.0,9837448.51,2014.0
+2019,IN,Bydureon,Exenatide Microspheres,7363.0,7359413.54,1572.0
+2019,KS,Bydureon,Exenatide Microspheres,2511.0,2308370.15,493.0
+2019,KY,Bydureon,Exenatide Microspheres,6916.0,6605012.430000001,1439.0
+2019,LA,Bydureon,Exenatide Microspheres,4342.0,3948455.6300000004,927.0
+2019,MA,Bydureon,Exenatide Microspheres,4096.0,3931208.2600000002,838.0
+2019,MD,Bydureon,Exenatide Microspheres,2733.0,2961630.95,647.0
+2019,ME,Bydureon,Exenatide Microspheres,1384.0,1384200.51,280.0
+2019,MI,Bydureon,Exenatide Microspheres,13392.0,13846306.79,2851.0
+2019,MN,Bydureon,Exenatide Microspheres,4952.0,4862605.16,1008.0
+2019,MO,Bydureon,Exenatide Microspheres,8192.0,7323295.52,1514.0
+2019,MS,Bydureon,Exenatide Microspheres,3414.0,2946856.5999999996,704.0
+2019,MT,Bydureon,Exenatide Microspheres,2130.0,1874484.32,
+2019,NC,Bydureon,Exenatide Microspheres,12836.0,11548846.75,2597.0
+2019,ND,Bydureon,Exenatide Microspheres,639.0,579873.66,123.0
+2019,NE,Bydureon,Exenatide Microspheres,2112.0,1913962.7,404.0
+2019,NH,Bydureon,Exenatide Microspheres,913.0,949715.82,
+2019,NJ,Bydureon,Exenatide Microspheres,6146.0,6253889.859999999,1380.0
+2019,NM,Bydureon,Exenatide Microspheres,2061.0,1898912.83,403.0
+2019,NV,Bydureon,Exenatide Microspheres,1334.0,1477773.37,351.0
+2019,NY,Bydureon,Exenatide Microspheres,15432.0,15357427.75,3369.0
+2019,OH,Bydureon,Exenatide Microspheres,15711.0,15864586.39,3199.0
+2019,OK,Bydureon,Exenatide Microspheres,2964.0,2731812.7600000002,599.0
+2019,OR,Bydureon,Exenatide Microspheres,4434.0,4054177.15,880.0
+2019,PA,Bydureon,Exenatide Microspheres,8542.0,8244538.29,1616.0
+2019,RI,Bydureon,Exenatide Microspheres,393.0,378554.82,83.0
+2019,SC,Bydureon,Exenatide Microspheres,4386.0,4228595.63,945.0
+2019,SD,Bydureon,Exenatide Microspheres,941.0,867262.31,161.0
+2019,TN,Bydureon,Exenatide Microspheres,9688.0,9570610.84,2220.0
+2019,TX,Bydureon,Exenatide Microspheres,24456.0,26548087.97,5682.0
+2019,US,Bydureon,Exenatide Microspheres,284232.0,277999783.46000004,59357.0
+2019,UT,Bydureon,Exenatide Microspheres,1636.0,1660408.4200000002,358.0
+2019,VA,Bydureon,Exenatide Microspheres,4471.0,4374626.87,987.0
+2019,VT,Bydureon,Exenatide Microspheres,403.0,393499.63,81.0
+2019,WA,Bydureon,Exenatide Microspheres,5028.0,4925192.140000001,1088.0
+2019,WI,Bydureon,Exenatide Microspheres,7826.0,7169918.63,1432.0
+2019,WV,Bydureon,Exenatide Microspheres,1966.0,1923435.6300000001,412.0
+2019,WY,Bydureon,Exenatide Microspheres,392.0,375079.55,83.0
+2019,AK,Bydureon Bcise,Exenatide Microspheres,117.0,141010.77,37.0
+2019,AL,Bydureon Bcise,Exenatide Microspheres,4685.0,4382190.72,1140.0
+2019,AR,Bydureon Bcise,Exenatide Microspheres,1962.0,1677957.17,427.0
+2019,AZ,Bydureon Bcise,Exenatide Microspheres,4138.0,4338828.22,1061.0
+2019,CA,Bydureon Bcise,Exenatide Microspheres,20502.0,19229611.51,4662.0
+2019,CO,Bydureon Bcise,Exenatide Microspheres,1889.0,1910568.26,421.0
+2019,CT,Bydureon Bcise,Exenatide Microspheres,1660.0,1680462.32,358.0
+2019,DC,Bydureon Bcise,Exenatide Microspheres,307.0,285398.69,71.0
+2019,DE,Bydureon Bcise,Exenatide Microspheres,977.0,1140605.22,251.0
+2019,FL,Bydureon Bcise,Exenatide Microspheres,14334.0,14835595.67,3612.0
+2019,GA,Bydureon Bcise,Exenatide Microspheres,8269.0,7720017.04,1868.0
+2019,HI,Bydureon Bcise,Exenatide Microspheres,540.0,578532.49,111.0
+2019,IA,Bydureon Bcise,Exenatide Microspheres,2768.0,2350132.92,523.0
+2019,ID,Bydureon Bcise,Exenatide Microspheres,1249.0,1098788.53,277.0
+2019,IL,Bydureon Bcise,Exenatide Microspheres,7064.0,7040498.42,1604.0
+2019,IN,Bydureon Bcise,Exenatide Microspheres,6655.0,6668348.07,1474.0
+2019,KS,Bydureon Bcise,Exenatide Microspheres,1926.0,1754389.76,394.0
+2019,KY,Bydureon Bcise,Exenatide Microspheres,4788.0,4579379.0,1176.0
+2019,LA,Bydureon Bcise,Exenatide Microspheres,3458.0,2933210.86,727.0
+2019,MA,Bydureon Bcise,Exenatide Microspheres,1665.0,1622491.78,381.0
+2019,MD,Bydureon Bcise,Exenatide Microspheres,2280.0,2563377.17,573.0
+2019,ME,Bydureon Bcise,Exenatide Microspheres,502.0,538044.01,122.0
+2019,MI,Bydureon Bcise,Exenatide Microspheres,8336.0,8897126.17,2049.0
+2019,MN,Bydureon Bcise,Exenatide Microspheres,1857.0,1847885.05,438.0
+2019,MO,Bydureon Bcise,Exenatide Microspheres,4300.0,3885427.1,917.0
+2019,MS,Bydureon Bcise,Exenatide Microspheres,3310.0,2742389.55,717.0
+2019,MT,Bydureon Bcise,Exenatide Microspheres,533.0,466223.94,109.0
+2019,NC,Bydureon Bcise,Exenatide Microspheres,8698.0,7708449.28,1952.0
+2019,ND,Bydureon Bcise,Exenatide Microspheres,657.0,519581.11,117.0
+2019,NE,Bydureon Bcise,Exenatide Microspheres,1462.0,1251105.26,274.0
+2019,NH,Bydureon Bcise,Exenatide Microspheres,454.0,440164.12,101.0
+2019,NJ,Bydureon Bcise,Exenatide Microspheres,7740.0,7949278.11,1717.0
+2019,NM,Bydureon Bcise,Exenatide Microspheres,1257.0,1230890.76,281.0
+2019,NV,Bydureon Bcise,Exenatide Microspheres,2083.0,2127022.69,565.0
+2019,NY,Bydureon Bcise,Exenatide Microspheres,15567.0,15371906.15,3408.0
+2019,OH,Bydureon Bcise,Exenatide Microspheres,9871.0,9586125.19,2096.0
+2019,OK,Bydureon Bcise,Exenatide Microspheres,3191.0,2772751.94,659.0
+2019,OR,Bydureon Bcise,Exenatide Microspheres,1833.0,1743845.04,440.0
+2019,PA,Bydureon Bcise,Exenatide Microspheres,5398.0,5246918.74,1140.0
+2019,RI,Bydureon Bcise,Exenatide Microspheres,309.0,281805.89,60.0
+2019,SC,Bydureon Bcise,Exenatide Microspheres,4998.0,4773278.78,1075.0
+2019,SD,Bydureon Bcise,Exenatide Microspheres,637.0,590935.0,133.0
+2019,TN,Bydureon Bcise,Exenatide Microspheres,8166.0,7939396.76,1956.0
+2019,TX,Bydureon Bcise,Exenatide Microspheres,24593.0,26243042.06,6254.0
+2019,US,Bydureon Bcise,Exenatide Microspheres,220801.0,215456403.07,50187.0
+2019,UT,Bydureon Bcise,Exenatide Microspheres,968.0,963009.5,227.0
+2019,VA,Bydureon Bcise,Exenatide Microspheres,3788.0,3673252.58,869.0
+2019,VT,Bydureon Bcise,Exenatide Microspheres,68.0,61029.25,21.0
+2019,WA,Bydureon Bcise,Exenatide Microspheres,2519.0,2415654.19,620.0
+2019,WI,Bydureon Bcise,Exenatide Microspheres,2780.0,2524465.58,564.0
+2019,WV,Bydureon Bcise,Exenatide Microspheres,1064.0,1065237.93,256.0
+2019,WY,Bydureon Bcise,Exenatide Microspheres,278.0,237761.12,56.0
+2019,AK,Byetta,Exenatide,62.0,88301.05,19.0
+2019,AL,Byetta,Exenatide,687.0,794370.7,159.0
+2019,AR,Byetta,Exenatide,343.0,353260.25,71.0
+2019,AZ,Byetta,Exenatide,1036.0,1206550.58,235.0
+2019,CA,Byetta,Exenatide,4126.0,4563263.29,884.0
+2019,CO,Byetta,Exenatide,992.0,1146337.5,240.0
+2019,CT,Byetta,Exenatide,508.0,703612.73,124.0
+2019,DC,Byetta,Exenatide,50.0,53889.02,11.0
+2019,DE,Byetta,Exenatide,189.0,256906.53,50.0
+2019,FL,Byetta,Exenatide,2991.0,3510056.41,694.0
+2019,GA,Byetta,Exenatide,1551.0,1728177.86,302.0
+2019,HI,Byetta,Exenatide,155.0,172524.66,27.0
+2019,IA,Byetta,Exenatide,825.0,804008.52,140.0
+2019,ID,Byetta,Exenatide,481.0,500159.99,101.0
+2019,IL,Byetta,Exenatide,1958.0,2251822.41,458.0
+2019,IN,Byetta,Exenatide,1211.0,1546229.38,293.0
+2019,KS,Byetta,Exenatide,518.0,501933.27,95.0
+2019,KY,Byetta,Exenatide,935.0,1048225.74,212.0
+2019,LA,Byetta,Exenatide,661.0,701024.66,143.0
+2019,MA,Byetta,Exenatide,1160.0,1353246.41,249.0
+2019,MD,Byetta,Exenatide,557.0,774938.21,133.0
+2019,ME,Byetta,Exenatide,320.0,389567.08,65.0
+2019,MI,Byetta,Exenatide,2405.0,3176850.12,612.0
+2019,MN,Byetta,Exenatide,1099.0,1244944.75,239.0
+2019,MO,Byetta,Exenatide,1512.0,1608937.98,298.0
+2019,MS,Byetta,Exenatide,420.0,411203.61,72.0
+2019,MT,Byetta,Exenatide,183.0,193519.62,38.0
+2019,NC,Byetta,Exenatide,1984.0,2228910.58,421.0
+2019,ND,Byetta,Exenatide,80.0,113849.39,25.0
+2019,NE,Byetta,Exenatide,250.0,264980.33,49.0
+2019,NH,Byetta,Exenatide,262.0,354549.15,66.0
+2019,NJ,Byetta,Exenatide,1321.0,1841975.6,324.0
+2019,NM,Byetta,Exenatide,366.0,437110.83,93.0
+2019,NV,Byetta,Exenatide,210.0,259562.07,60.0
+2019,NY,Byetta,Exenatide,4031.0,4776679.73,848.0
+2019,OH,Byetta,Exenatide,3812.0,4623713.39,855.0
+2019,OK,Byetta,Exenatide,448.0,463064.07,116.0
+2019,OR,Byetta,Exenatide,766.0,849096.11,176.0
+2019,PA,Byetta,Exenatide,1750.0,2117750.36,390.0
+2019,RI,Byetta,Exenatide,143.0,127588.59,28.0
+2019,SC,Byetta,Exenatide,1105.0,1162001.09,216.0
+2019,SD,Byetta,Exenatide,75.0,82012.06,19.0
+2019,TN,Byetta,Exenatide,1593.0,1778560.89,382.0
+2019,TX,Byetta,Exenatide,3114.0,3686251.93,756.0
+2019,US,Byetta,Exenatide,52880.0,61401577.13,11574.0
+2019,UT,Byetta,Exenatide,245.0,293473.39,62.0
+2019,VA,Byetta,Exenatide,883.0,1034944.06,191.0
+2019,VT,Byetta,Exenatide,112.0,140341.45,32.0
+2019,WA,Byetta,Exenatide,1746.0,1894019.37,391.0
+2019,WI,Byetta,Exenatide,1182.0,1290108.43,257.0
+2019,WV,Byetta,Exenatide,349.0,387567.71,86.0
+2019,WY,Byetta,Exenatide,23.0,23557.51,
+2019,AK,Ozempic,Semaglutide,537.0,710594.42,182.0
+2019,AL,Ozempic,Semaglutide,16378.0,16718470.69,4592.0
+2019,AR,Ozempic,Semaglutide,3550.0,3461886.1,974.0
+2019,AZ,Ozempic,Semaglutide,5698.0,6495369.25,1796.0
+2019,CA,Ozempic,Semaglutide,42655.0,43046369.73,11362.0
+2019,CO,Ozempic,Semaglutide,1880.0,2144611.73,572.0
+2019,CT,Ozempic,Semaglutide,6928.0,7969621.19,1915.0
+2019,DC,Ozempic,Semaglutide,588.0,629188.34,169.0
+2019,DE,Ozempic,Semaglutide,2318.0,2957568.05,674.0
+2019,FL,Ozempic,Semaglutide,33641.0,38411671.52,10096.0
+2019,GA,Ozempic,Semaglutide,16632.0,17194515.4,4896.0
+2019,HI,Ozempic,Semaglutide,2680.0,3311647.93,800.0
+2019,IA,Ozempic,Semaglutide,5960.0,5537933.21,1626.0
+2019,ID,Ozempic,Semaglutide,2154.0,2121568.08,562.0
+2019,IL,Ozempic,Semaglutide,15080.0,15942084.35,4174.0
+2019,IN,Ozempic,Semaglutide,13577.0,14475726.42,3757.0
+2019,KS,Ozempic,Semaglutide,6213.0,6190136.72,1603.0
+2019,KY,Ozempic,Semaglutide,11132.0,11524681.21,3083.0
+2019,LA,Ozempic,Semaglutide,11154.0,10911171.38,2786.0
+2019,MA,Ozempic,Semaglutide,10832.0,11370563.12,2659.0
+2019,MD,Ozempic,Semaglutide,7039.0,8985160.38,2213.0
+2019,ME,Ozempic,Semaglutide,1185.0,1313627.78,322.0
+2019,MI,Ozempic,Semaglutide,10590.0,11211230.01,3180.0
+2019,MN,Ozempic,Semaglutide,10350.0,10417236.64,2351.0
+2019,MO,Ozempic,Semaglutide,11473.0,11186547.28,3140.0
+2019,MS,Ozempic,Semaglutide,9397.0,9013165.89,2435.0
+2019,MT,Ozempic,Semaglutide,1437.0,1412022.32,345.0
+2019,NC,Ozempic,Semaglutide,30370.0,30319408.75,8186.0
+2019,ND,Ozempic,Semaglutide,1842.0,1874396.43,436.0
+2019,NE,Ozempic,Semaglutide,2627.0,2478772.24,629.0
+2019,NH,Ozempic,Semaglutide,1269.0,1448932.27,364.0
+2019,NJ,Ozempic,Semaglutide,13920.0,16401882.96,4073.0
+2019,NM,Ozempic,Semaglutide,1739.0,1818672.89,530.0
+2019,NV,Ozempic,Semaglutide,3647.0,3892601.02,1067.0
+2019,NY,Ozempic,Semaglutide,45226.0,48576046.46,11646.0
+2019,OH,Ozempic,Semaglutide,16875.0,17889731.42,4599.0
+2019,OK,Ozempic,Semaglutide,5931.0,5861205.74,1617.0
+2019,OR,Ozempic,Semaglutide,3200.0,3222058.85,856.0
+2019,PA,Ozempic,Semaglutide,34025.0,34451090.15,8590.0
+2019,RI,Ozempic,Semaglutide,877.0,843547.31,221.0
+2019,SC,Ozempic,Semaglutide,10815.0,10900207.52,3096.0
+2019,SD,Ozempic,Semaglutide,1592.0,1531640.35,389.0
+2019,TN,Ozempic,Semaglutide,13403.0,14493718.04,3850.0
+2019,TX,Ozempic,Semaglutide,45631.0,50357292.8,13780.0
+2019,US,Ozempic,Semaglutide,523451.0,552347407.77,142474.0
+2019,UT,Ozempic,Semaglutide,1151.0,1166245.42,391.0
+2019,VA,Ozempic,Semaglutide,9176.0,10089536.18,2560.0
+2019,VT,Ozempic,Semaglutide,1060.0,1141969.77,270.0
+2019,WA,Ozempic,Semaglutide,5111.0,5285375.95,1321.0
+2019,WI,Ozempic,Semaglutide,6255.0,6412874.11,1586.0
+2019,WV,Ozempic,Semaglutide,5462.0,6146041.58,1605.0
+2019,WY,Ozempic,Semaglutide,374.0,339360.78,112.0
+2019,CA,Rybelsus,Semaglutide,58.0,53959.73,45.0
+2019,FL,Rybelsus,Semaglutide,27.0,28682.68,18.0
+2019,GA,Rybelsus,Semaglutide,15.0,13520.96,
+2019,IN,Rybelsus,Semaglutide,21.0,20754.04,14.0
+2019,MO,Rybelsus,Semaglutide,13.0,10087.46,
+2019,NC,Rybelsus,Semaglutide,14.0,11075.62,11.0
+2019,NJ,Rybelsus,Semaglutide,40.0,37336.89,31.0
+2019,NY,Rybelsus,Semaglutide,41.0,38492.95,33.0
+2019,PA,Rybelsus,Semaglutide,21.0,21680.39,16.0
+2019,TX,Rybelsus,Semaglutide,27.0,24557.68,20.0
+2019,US,Rybelsus,Semaglutide,400.0,367221.8,308.0
+2019,AK,Trulicity,Dulaglutide,2034.0,2516234.21,416.0
+2019,AL,Trulicity,Dulaglutide,45808.0,47845872.51,8692.0
+2019,AR,Trulicity,Dulaglutide,16794.0,16598697.65,3082.0
+2019,AZ,Trulicity,Dulaglutide,30301.0,34499558.96,6419.0
+2019,CA,Trulicity,Dulaglutide,182191.0,183575290.5,32487.0
+2019,CO,Trulicity,Dulaglutide,18472.0,19260147.18,3427.0
+2019,CT,Trulicity,Dulaglutide,20784.0,23371272.91,4015.0
+2019,DC,Trulicity,Dulaglutide,3827.0,4123636.85,827.0
+2019,DE,Trulicity,Dulaglutide,8375.0,10954675.82,1887.0
+2019,FL,Trulicity,Dulaglutide,110282.0,127593731.79,23823.0
+2019,GA,Trulicity,Dulaglutide,77186.0,80790313.75,14186.0
+2019,HI,Trulicity,Dulaglutide,5819.0,7285681.04,1252.0
+2019,IA,Trulicity,Dulaglutide,16919.0,16209057.47,2732.0
+2019,ID,Trulicity,Dulaglutide,12193.0,12611143.6,2271.0
+2019,IL,Trulicity,Dulaglutide,51367.0,56086731.12,9889.0
+2019,IN,Trulicity,Dulaglutide,57024.0,62132279.77,10763.0
+2019,KS,Trulicity,Dulaglutide,18697.0,19035841.83,3406.0
+2019,KY,Trulicity,Dulaglutide,36039.0,36235572.23,6658.0
+2019,LA,Trulicity,Dulaglutide,50837.0,50769067.1,9298.0
+2019,MA,Trulicity,Dulaglutide,83474.0,85067373.11,14102.0
+2019,MD,Trulicity,Dulaglutide,35156.0,43228801.96,7418.0
+2019,ME,Trulicity,Dulaglutide,11416.0,12721394.18,2106.0
+2019,MI,Trulicity,Dulaglutide,66679.0,74229430.6,13124.0
+2019,MN,Trulicity,Dulaglutide,26521.0,29898780.72,4869.0
+2019,MO,Trulicity,Dulaglutide,48131.0,47280988.59,8580.0
+2019,MS,Trulicity,Dulaglutide,22480.0,21986576.96,4279.0
+2019,MT,Trulicity,Dulaglutide,5146.0,5374142.46,899.0
+2019,NC,Trulicity,Dulaglutide,84455.0,85756488.39,15236.0
+2019,ND,Trulicity,Dulaglutide,4143.0,3993508.07,716.0
+2019,NE,Trulicity,Dulaglutide,11993.0,12058653.02,2051.0
+2019,NH,Trulicity,Dulaglutide,8992.0,9702106.15,1695.0
+2019,NJ,Trulicity,Dulaglutide,53387.0,60986210.03,10290.0
+2019,NM,Trulicity,Dulaglutide,12796.0,13348751.59,2586.0
+2019,NV,Trulicity,Dulaglutide,15411.0,17308205.83,3239.0
+2019,NY,Trulicity,Dulaglutide,190094.0,196204444.48,33114.0
+2019,OH,Trulicity,Dulaglutide,88622.0,92596530.06,16584.0
+2019,OK,Trulicity,Dulaglutide,25425.0,27516865.71,4989.0
+2019,OR,Trulicity,Dulaglutide,17495.0,17845556.95,3204.0
+2019,PA,Trulicity,Dulaglutide,122825.0,122438764.65,21474.0
+2019,RI,Trulicity,Dulaglutide,5030.0,4565459.53,930.0
+2019,SC,Trulicity,Dulaglutide,50526.0,52958237.5,9339.0
+2019,SD,Trulicity,Dulaglutide,3910.0,3949161.88,665.0
+2019,TN,Trulicity,Dulaglutide,64999.0,71616897.15,13064.0
+2019,TX,Trulicity,Dulaglutide,167838.0,196824903.15,35936.0
+2019,US,Trulicity,Dulaglutide,2138205.0,2272624470.8,392893.0
+2019,UT,Trulicity,Dulaglutide,12545.0,13360727.57,2405.0
+2019,VA,Trulicity,Dulaglutide,42467.0,43220924.1,7979.0
+2019,VT,Trulicity,Dulaglutide,3612.0,3787261.1,665.0
+2019,WA,Trulicity,Dulaglutide,23720.0,25188282.37,4479.0
+2019,WI,Trulicity,Dulaglutide,32260.0,32462406.75,5736.0
+2019,WV,Trulicity,Dulaglutide,20679.0,23765794.69,3932.0
+2019,WY,Trulicity,Dulaglutide,2702.0,2766855.31,486.0
+2019,AK,Victoza,Liraglutide,3534.0,4532520.63,957.0
+2019,AL,Victoza,Liraglutide,34849.0,40046712.82,8547.0
+2019,AR,Victoza,Liraglutide,17499.0,17946185.42,4058.0
+2019,AZ,Victoza,Liraglutide,26538.0,32533812.61,7219.0
+2019,CA,Victoza,Liraglutide,109373.0,127162097.58,25317.0
+2019,CO,Victoza,Liraglutide,14759.0,17764940.87,3645.0
+2019,CT,Victoza,Liraglutide,21179.0,28111485.900000002,5210.0
+2019,DC,Victoza,Liraglutide,1727.0,2233623.91,486.0
+2019,DE,Victoza,Liraglutide,4873.0,7494035.88,1337.0
+2019,FL,Victoza,Liraglutide,76540.0,98776248.14999999,20179.0
+2019,GA,Victoza,Liraglutide,41930.0,50180527.75,10046.0
+2019,HI,Victoza,Liraglutide,6337.0,9676521.669999998,1733.0
+2019,IA,Victoza,Liraglutide,23001.0,24121777.03,4687.0
+2019,ID,Victoza,Liraglutide,8723.0,9122078.1,1986.0
+2019,IL,Victoza,Liraglutide,53598.0,65462344.25,13032.0
+2019,IN,Victoza,Liraglutide,42965.0,52754364.2,10244.0
+2019,KS,Victoza,Liraglutide,20482.0,22950339.45,4542.0
+2019,KY,Victoza,Liraglutide,27550.0,31902840.73,6367.0
+2019,LA,Victoza,Liraglutide,28108.0,30966612.93,6804.0
+2019,MA,Victoza,Liraglutide,25585.0,31912147.34,5992.0
+2019,MD,Victoza,Liraglutide,18612.0,26665305.93,4985.0
+2019,ME,Victoza,Liraglutide,7094.0,9148360.27,1778.0
+2019,MI,Victoza,Liraglutide,54387.0,66982666.67,13658.0
+2019,MN,Victoza,Liraglutide,32580.0,39416005.95,7651.0
+2019,MO,Victoza,Liraglutide,42767.0,46783523.57,9590.0
+2019,MS,Victoza,Liraglutide,21367.0,23237856.33,5137.0
+2019,MT,Victoza,Liraglutide,7484.0,8367846.58,1696.0
+2019,NC,Victoza,Liraglutide,83012.0,95608618.31,19262.0
+2019,ND,Victoza,Liraglutide,6703.0,7773924.59,1411.0
+2019,NE,Victoza,Liraglutide,9544.0,10235656.78,1909.0
+2019,NH,Victoza,Liraglutide,7042.0,8897975.75,1680.0
+2019,NJ,Victoza,Liraglutide,38471.0,50101027.730000004,8917.0
+2019,NM,Victoza,Liraglutide,10154.0,11284882.53,2532.0
+2019,NV,Victoza,Liraglutide,10910.0,14155612.91,2886.0
+2019,NY,Victoza,Liraglutide,115498.0,140284412.70000002,25543.0
+2019,OH,Victoza,Liraglutide,75726.0,87133317.76,17299.0
+2019,OK,Victoza,Liraglutide,21978.0,25282433.04,5259.0
+2019,OR,Victoza,Liraglutide,18310.0,20485221.799999997,4333.0
+2019,PA,Victoza,Liraglutide,85391.0,97932663.21000001,18602.0
+2019,RI,Victoza,Liraglutide,3854.0,4125115.99,862.0
+2019,SC,Victoza,Liraglutide,31104.0,37932200.519999996,7486.0
+2019,SD,Victoza,Liraglutide,4174.0,4602915.279999999,928.0
+2019,TN,Victoza,Liraglutide,36727.0,45917626.410000004,9513.0
+2019,TX,Victoza,Liraglutide,126656.0,163605541.59,33269.0
+2019,US,Victoza,Liraglutide,1578130.0,1893808350.49,369347.0
+2019,UT,Victoza,Liraglutide,8876.0,10495501.56,2204.0
+2019,VA,Victoza,Liraglutide,32352.0,40556553.65,8056.0
+2019,VT,Victoza,Liraglutide,3885.0,5105420.95,950.0
+2019,WA,Victoza,Liraglutide,28876.0,33277652.18,7243.0
+2019,WI,Victoza,Liraglutide,26438.0,30422207.62,6103.0
+2019,WV,Victoza,Liraglutide,13208.0,16411071.41,3107.0
+2019,WY,Victoza,Liraglutide,2596.0,2872079.37,595.0
+2020,NJ,Adlyxin,Lixisenatide,30.0,33480.39,
+2020,US,Adlyxin,Lixisenatide,71.0,66455.6,24.0
+2020,AK,Bydureon,Exenatide Microspheres,295.0,370127.67,66.0
+2020,AL,Bydureon,Exenatide Microspheres,2914.0,3036806.05,567.0
+2020,AR,Bydureon,Exenatide Microspheres,2395.0,2240019.22,420.0
+2020,AZ,Bydureon,Exenatide Microspheres,4172.0,4570697.28,938.0
+2020,CA,Bydureon,Exenatide Microspheres,17759.0,18282800.49,3454.0
+2020,CO,Bydureon,Exenatide Microspheres,4721.0,5263303.85,984.0
+2020,CT,Bydureon,Exenatide Microspheres,2041.0,2240565.69,399.0
+2020,DC,Bydureon,Exenatide Microspheres,779.0,719737.11,143.0
+2020,DE,Bydureon,Exenatide Microspheres,658.0,805582.04,159.0
+2020,FL,Bydureon,Exenatide Microspheres,13343.0,14456381.07,2864.0
+2020,GA,Bydureon,Exenatide Microspheres,6397.0,6670199.11,
+2020,HI,Bydureon,Exenatide Microspheres,318.0,379243.46,68.0
+2020,IA,Bydureon,Exenatide Microspheres,4147.0,3785476.0,657.0
+2020,ID,Bydureon,Exenatide Microspheres,1835.0,1767052.88,313.0
+2020,IL,Bydureon,Exenatide Microspheres,8006.0,8537113.82,1519.0
+2020,IN,Bydureon,Exenatide Microspheres,5782.0,6229523.45,1097.0
+2020,KS,Bydureon,Exenatide Microspheres,1950.0,1936983.4,336.0
+2020,KY,Bydureon,Exenatide Microspheres,5314.0,5591002.08,1020.0
+2020,LA,Bydureon,Exenatide Microspheres,3931.0,3834148.43,769.0
+2020,MA,Bydureon,Exenatide Microspheres,3281.0,3321999.94,579.0
+2020,MD,Bydureon,Exenatide Microspheres,1984.0,2337253.34,436.0
+2020,ME,Bydureon,Exenatide Microspheres,1183.0,1310697.72,240.0
+2020,MI,Bydureon,Exenatide Microspheres,11064.0,12579685.32,2264.0
+2020,MN,Bydureon,Exenatide Microspheres,3916.0,4073786.11,743.0
+2020,MO,Bydureon,Exenatide Microspheres,7020.0,6722628.8,1213.0
+2020,MS,Bydureon,Exenatide Microspheres,2548.0,2425195.29,483.0
+2020,MT,Bydureon,Exenatide Microspheres,1850.0,1718795.63,309.0
+2020,NC,Bydureon,Exenatide Microspheres,10079.0,9795288.45,1810.0
+2020,ND,Bydureon,Exenatide Microspheres,703.0,687320.87,119.0
+2020,NE,Bydureon,Exenatide Microspheres,1736.0,1657481.03,291.0
+2020,NH,Bydureon,Exenatide Microspheres,833.0,873554.39,154.0
+2020,NJ,Bydureon,Exenatide Microspheres,5101.0,5555689.44,990.0
+2020,NM,Bydureon,Exenatide Microspheres,1612.0,1615047.95,277.0
+2020,NV,Bydureon,Exenatide Microspheres,995.0,1209764.73,254.0
+2020,NY,Bydureon,Exenatide Microspheres,11570.0,12418438.940000001,
+2020,OH,Bydureon,Exenatide Microspheres,12236.0,13373660.09,2282.0
+2020,OK,Bydureon,Exenatide Microspheres,2521.0,2537581.56,468.0
+2020,OR,Bydureon,Exenatide Microspheres,3339.0,3414999.01,623.0
+2020,PA,Bydureon,Exenatide Microspheres,6483.0,6838509.96,
+2020,RI,Bydureon,Exenatide Microspheres,319.0,331587.08,67.0
+2020,SC,Bydureon,Exenatide Microspheres,3357.0,3518475.94,674.0
+2020,SD,Bydureon,Exenatide Microspheres,898.0,854137.35,146.0
+2020,TN,Bydureon,Exenatide Microspheres,8084.0,8456228.97,1647.0
+2020,TX,Bydureon,Exenatide Microspheres,19176.0,22607031.0,4225.0
+2020,US,Bydureon,Exenatide Microspheres,229154.0,241772276.15,43710.0
+2020,UT,Bydureon,Exenatide Microspheres,1392.0,1480086.67,279.0
+2020,VA,Bydureon,Exenatide Microspheres,4250.0,4386886.66,863.0
+2020,VT,Bydureon,Exenatide Microspheres,389.0,413802.85,87.0
+2020,WA,Bydureon,Exenatide Microspheres,4420.0,4689579.21,918.0
+2020,WI,Bydureon,Exenatide Microspheres,6815.0,6761803.76,1170.0
+2020,WV,Bydureon,Exenatide Microspheres,1699.0,1779344.18,324.0
+2020,WY,Bydureon,Exenatide Microspheres,418.0,382005.97,70.0
+2020,AK,Bydureon Bcise,Exenatide Microspheres,206.0,263956.52,53.0
+2020,AL,Bydureon Bcise,Exenatide Microspheres,5634.0,5755393.71,1184.0
+2020,AR,Bydureon Bcise,Exenatide Microspheres,2600.0,2411391.51,510.0
+2020,AZ,Bydureon Bcise,Exenatide Microspheres,4518.0,5406835.13,1051.0
+2020,CA,Bydureon Bcise,Exenatide Microspheres,22680.0,23879168.07,4457.0
+2020,CO,Bydureon Bcise,Exenatide Microspheres,2147.0,2384567.73,435.0
+2020,CT,Bydureon Bcise,Exenatide Microspheres,1727.0,2052852.65,349.0
+2020,DC,Bydureon Bcise,Exenatide Microspheres,306.0,349669.77,64.0
+2020,DE,Bydureon Bcise,Exenatide Microspheres,1054.0,1244685.56,217.0
+2020,FL,Bydureon Bcise,Exenatide Microspheres,16298.0,18132661.35,3648.0
+2020,GA,Bydureon Bcise,Exenatide Microspheres,7634.0,8311101.66,1607.0
+2020,HI,Bydureon Bcise,Exenatide Microspheres,614.0,753966.22,139.0
+2020,IA,Bydureon Bcise,Exenatide Microspheres,3200.0,3084757.57,559.0
+2020,ID,Bydureon Bcise,Exenatide Microspheres,1642.0,1560947.12,304.0
+2020,IL,Bydureon Bcise,Exenatide Microspheres,7709.0,8616298.45,1553.0
+2020,IN,Bydureon Bcise,Exenatide Microspheres,7033.0,8072576.49,1453.0
+2020,KS,Bydureon Bcise,Exenatide Microspheres,2142.0,2158451.81,397.0
+2020,KY,Bydureon Bcise,Exenatide Microspheres,6461.0,6732243.3,1324.0
+2020,LA,Bydureon Bcise,Exenatide Microspheres,3704.0,3506950.53,703.0
+2020,MA,Bydureon Bcise,Exenatide Microspheres,1724.0,1889592.38,349.0
+2020,MD,Bydureon Bcise,Exenatide Microspheres,2351.0,2852352.09,527.0
+2020,ME,Bydureon Bcise,Exenatide Microspheres,566.0,675157.81,133.0
+2020,MI,Bydureon Bcise,Exenatide Microspheres,11322.0,13028186.51,2368.0
+2020,MN,Bydureon Bcise,Exenatide Microspheres,1932.0,2142667.61,371.0
+2020,MO,Bydureon Bcise,Exenatide Microspheres,4749.0,4747738.58,942.0
+2020,MS,Bydureon Bcise,Exenatide Microspheres,3973.0,3729465.83,756.0
+2020,MT,Bydureon Bcise,Exenatide Microspheres,738.0,689032.72,145.0
+2020,NC,Bydureon Bcise,Exenatide Microspheres,9324.0,9253322.61,1859.0
+2020,ND,Bydureon Bcise,Exenatide Microspheres,751.0,708625.21,127.0
+2020,NE,Bydureon Bcise,Exenatide Microspheres,1602.0,1532501.63,270.0
+2020,NH,Bydureon Bcise,Exenatide Microspheres,535.0,533569.01,101.0
+2020,NJ,Bydureon Bcise,Exenatide Microspheres,8550.0,9569091.08,1720.0
+2020,NM,Bydureon Bcise,Exenatide Microspheres,1492.0,1583079.93,304.0
+2020,NV,Bydureon Bcise,Exenatide Microspheres,2259.0,2546175.87,538.0
+2020,NY,Bydureon Bcise,Exenatide Microspheres,16114.0,17439806.04,3134.0
+2020,OH,Bydureon Bcise,Exenatide Microspheres,10948.0,11977155.55,2172.0
+2020,OK,Bydureon Bcise,Exenatide Microspheres,3379.0,3172282.39,616.0
+2020,OR,Bydureon Bcise,Exenatide Microspheres,2176.0,2252773.59,416.0
+2020,PA,Bydureon Bcise,Exenatide Microspheres,5201.0,5772346.73,1009.0
+2020,RI,Bydureon Bcise,Exenatide Microspheres,321.0,313623.59,56.0
+2020,SC,Bydureon Bcise,Exenatide Microspheres,5069.0,5553005.89,1029.0
+2020,SD,Bydureon Bcise,Exenatide Microspheres,864.0,853854.91,162.0
+2020,TN,Bydureon Bcise,Exenatide Microspheres,8882.0,9494705.34,1957.0
+2020,TX,Bydureon Bcise,Exenatide Microspheres,26916.0,32443000.22,6227.0
+2020,US,Bydureon Bcise,Exenatide Microspheres,245720.0,266142587.93,49685.0
+2020,UT,Bydureon Bcise,Exenatide Microspheres,1371.0,1423813.57,289.0
+2020,VA,Bydureon Bcise,Exenatide Microspheres,4312.0,4648789.05,896.0
+2020,VT,Bydureon Bcise,Exenatide Microspheres,151.0,145995.71,30.0
+2020,WA,Bydureon Bcise,Exenatide Microspheres,3587.0,3627414.54,718.0
+2020,WI,Bydureon Bcise,Exenatide Microspheres,3312.0,3265933.47,572.0
+2020,WV,Bydureon Bcise,Exenatide Microspheres,1106.0,1203014.16,233.0
+2020,WY,Bydureon Bcise,Exenatide Microspheres,239.0,242847.93,44.0
+2020,AK,Byetta,Exenatide,71.0,90089.49,17.0
+2020,AL,Byetta,Exenatide,464.0,578173.29,102.0
+2020,AR,Byetta,Exenatide,286.0,319517.26,60.0
+2020,AZ,Byetta,Exenatide,658.0,832382.77,164.0
+2020,CA,Byetta,Exenatide,2746.0,3291481.22,630.0
+2020,CO,Byetta,Exenatide,824.0,999500.7,197.0
+2020,CT,Byetta,Exenatide,425.0,635727.42,97.0
+2020,DC,Byetta,Exenatide,52.0,71231.53,11.0
+2020,DE,Byetta,Exenatide,134.0,200694.74,36.0
+2020,FL,Byetta,Exenatide,2256.0,2780753.45,501.0
+2020,GA,Byetta,Exenatide,1014.0,1175818.79,221.0
+2020,HI,Byetta,Exenatide,92.0,118836.95,20.0
+2020,IA,Byetta,Exenatide,609.0,585413.63,101.0
+2020,ID,Byetta,Exenatide,446.0,477776.07,84.0
+2020,IL,Byetta,Exenatide,1377.0,1607196.85,310.0
+2020,IN,Byetta,Exenatide,835.0,1142423.35,203.0
+2020,KS,Byetta,Exenatide,475.0,467973.62,85.0
+2020,KY,Byetta,Exenatide,772.0,849460.75,155.0
+2020,LA,Byetta,Exenatide,495.0,507631.98,107.0
+2020,MA,Byetta,Exenatide,800.0,1000907.78,176.0
+2020,MD,Byetta,Exenatide,425.0,582672.09,89.0
+2020,ME,Byetta,Exenatide,260.0,378071.62,63.0
+2020,MI,Byetta,Exenatide,1815.0,2450887.77,442.0
+2020,MN,Byetta,Exenatide,785.0,892951.94,165.0
+2020,MO,Byetta,Exenatide,1251.0,1310507.44,227.0
+2020,MS,Byetta,Exenatide,302.0,340987.72,59.0
+2020,MT,Byetta,Exenatide,176.0,172159.67,32.0
+2020,NC,Byetta,Exenatide,1202.0,1425193.18,295.0
+2020,ND,Byetta,Exenatide,87.0,97860.14,18.0
+2020,NE,Byetta,Exenatide,207.0,228386.09,38.0
+2020,NH,Byetta,Exenatide,238.0,299453.74,52.0
+2020,NJ,Byetta,Exenatide,1090.0,1540331.42,244.0
+2020,NM,Byetta,Exenatide,290.0,352427.79,70.0
+2020,NV,Byetta,Exenatide,141.0,206072.18,43.0
+2020,NY,Byetta,Exenatide,2932.0,3508299.28,580.0
+2020,OH,Byetta,Exenatide,3004.0,3692754.98,652.0
+2020,OK,Byetta,Exenatide,381.0,370984.46,69.0
+2020,OR,Byetta,Exenatide,592.0,684225.36,130.0
+2020,PA,Byetta,Exenatide,1316.0,1645409.46,278.0
+2020,RI,Byetta,Exenatide,90.0,79757.28,14.0
+2020,SC,Byetta,Exenatide,833.0,963980.82,171.0
+2020,SD,Byetta,Exenatide,64.0,65365.03,11.0
+2020,TN,Byetta,Exenatide,1245.0,1389149.69,280.0
+2020,TX,Byetta,Exenatide,2387.0,2917540.46,530.0
+2020,US,Byetta,Exenatide,39793.0,47676631.52,8494.0
+2020,UT,Byetta,Exenatide,199.0,242323.72,47.0
+2020,VA,Byetta,Exenatide,696.0,839680.39,158.0
+2020,VT,Byetta,Exenatide,162.0,196585.47,35.0
+2020,WA,Byetta,Exenatide,1473.0,1662509.81,325.0
+2020,WI,Byetta,Exenatide,957.0,1006970.45,193.0
+2020,WV,Byetta,Exenatide,271.0,326941.31,58.0
+2020,WY,Byetta,Exenatide,12.0,8788.7,
+2020,AK,Ozempic,Semaglutide,1910.0,2422968.95,470.0
+2020,AL,Ozempic,Semaglutide,37924.0,44021038.5,8660.0
+2020,AR,Ozempic,Semaglutide,9956.0,10349644.29,2281.0
+2020,AZ,Ozempic,Semaglutide,14912.0,19087305.91,3707.0
+2020,CA,Ozempic,Semaglutide,92146.0,109145603.56,20008.0
+2020,CO,Ozempic,Semaglutide,5361.0,6831922.53,1382.0
+2020,CT,Ozempic,Semaglutide,15600.0,21347017.9,3692.0
+2020,DC,Ozempic,Semaglutide,1529.0,1984572.56,391.0
+2020,DE,Ozempic,Semaglutide,4669.0,6968912.73,1208.0
+2020,FL,Ozempic,Semaglutide,78481.0,102818903.01,20097.0
+2020,GA,Ozempic,Semaglutide,42809.0,51000759.84,9911.0
+2020,HI,Ozempic,Semaglutide,6200.0,9832868.94,1562.0
+2020,IA,Ozempic,Semaglutide,18882.0,19502121.88,3713.0
+2020,ID,Ozempic,Semaglutide,5558.0,5915251.8,1247.0
+2020,IL,Ozempic,Semaglutide,37321.0,46305172.98,8596.0
+2020,IN,Ozempic,Semaglutide,30579.0,38513044.34,7208.0
+2020,KS,Ozempic,Semaglutide,14292.0,15871616.57,3038.0
+2020,KY,Ozempic,Semaglutide,24613.0,28800257.3,5502.0
+2020,LA,Ozempic,Semaglutide,21592.0,24502516.27,4717.0
+2020,MA,Ozempic,Semaglutide,22317.0,28306366.35,4691.0
+2020,MD,Ozempic,Semaglutide,15408.0,22221724.47,4023.0
+2020,ME,Ozempic,Semaglutide,2537.0,3219930.43,610.0
+2020,MI,Ozempic,Semaglutide,25120.0,29593332.71,5779.0
+2020,MN,Ozempic,Semaglutide,21033.0,24589798.28,4084.0
+2020,MO,Ozempic,Semaglutide,31455.0,34278835.75,6931.0
+2020,MS,Ozempic,Semaglutide,19629.0,21554889.2,4238.0
+2020,MT,Ozempic,Semaglutide,3327.0,3718370.54,688.0
+2020,NC,Ozempic,Semaglutide,75182.0,87261444.05,16605.0
+2020,ND,Ozempic,Semaglutide,4277.0,4824212.73,867.0
+2020,NE,Ozempic,Semaglutide,6815.0,7155547.54,1363.0
+2020,NH,Ozempic,Semaglutide,3312.0,3847808.55,725.0
+2020,NJ,Ozempic,Semaglutide,29752.0,39539738.02,7013.0
+2020,NM,Ozempic,Semaglutide,4469.0,5154987.06,1038.0
+2020,NV,Ozempic,Semaglutide,8350.0,10409173.44,2017.0
+2020,NY,Ozempic,Semaglutide,94013.0,114314267.37,20212.0
+2020,OH,Ozempic,Semaglutide,34957.0,41550660.68,7910.0
+2020,OK,Ozempic,Semaglutide,15158.0,16211772.68,3244.0
+2020,OR,Ozempic,Semaglutide,8600.0,9956445.04,1950.0
+2020,PA,Ozempic,Semaglutide,68392.0,80403172.14,14840.0
+2020,RI,Ozempic,Semaglutide,2167.0,2572677.21,513.0
+2020,SC,Ozempic,Semaglutide,26553.0,31479158.89,6307.0
+2020,SD,Ozempic,Semaglutide,4019.0,4306038.56,808.0
+2020,TN,Ozempic,Semaglutide,34019.0,41195878.38,8343.0
+2020,TX,Ozempic,Semaglutide,107947.0,138217931.47,26602.0
+2020,US,Ozempic,Semaglutide,1203976.0,1455600111.1,269621.0
+2020,UT,Ozempic,Semaglutide,3579.0,3955758.84,852.0
+2020,VA,Ozempic,Semaglutide,20379.0,25669321.72,4868.0
+2020,VT,Ozempic,Semaglutide,2387.0,2873000.9,524.0
+2020,WA,Ozempic,Semaglutide,13313.0,15315229.95,2929.0
+2020,WI,Ozempic,Semaglutide,16397.0,18880258.19,3484.0
+2020,WV,Ozempic,Semaglutide,11878.0,14880457.42,2850.0
+2020,WY,Ozempic,Semaglutide,1404.0,1435239.75,327.0
+2020,AK,Rybelsus,Semaglutide,160.0,187099.73,45.0
+2020,AL,Rybelsus,Semaglutide,2318.0,2380744.42,1018.0
+2020,AR,Rybelsus,Semaglutide,477.0,511927.8,213.0
+2020,AZ,Rybelsus,Semaglutide,890.0,1001254.38,397.0
+2020,CA,Rybelsus,Semaglutide,8236.0,8959049.31,3218.0
+2020,CO,Rybelsus,Semaglutide,452.0,467942.1,156.0
+2020,CT,Rybelsus,Semaglutide,726.0,867283.75,299.0
+2020,DC,Rybelsus,Semaglutide,77.0,107007.0,35.0
+2020,DE,Rybelsus,Semaglutide,205.0,242246.96,76.0
+2020,FL,Rybelsus,Semaglutide,5160.0,5826098.17,2196.0
+2020,GA,Rybelsus,Semaglutide,3244.0,3613612.22,1400.0
+2020,HI,Rybelsus,Semaglutide,522.0,588990.92,192.0
+2020,IA,Rybelsus,Semaglutide,510.0,484396.88,180.0
+2020,ID,Rybelsus,Semaglutide,181.0,199156.78,85.0
+2020,IL,Rybelsus,Semaglutide,1450.0,1578519.44,600.0
+2020,IN,Rybelsus,Semaglutide,1403.0,1509208.77,533.0
+2020,KS,Rybelsus,Semaglutide,535.0,544925.86,211.0
+2020,KY,Rybelsus,Semaglutide,1182.0,1273580.54,500.0
+2020,LA,Rybelsus,Semaglutide,1402.0,1338552.38,557.0
+2020,MA,Rybelsus,Semaglutide,674.0,725655.78,278.0
+2020,MD,Rybelsus,Semaglutide,803.0,983264.01,362.0
+2020,ME,Rybelsus,Semaglutide,176.0,210681.41,90.0
+2020,MI,Rybelsus,Semaglutide,1240.0,1311774.27,526.0
+2020,MN,Rybelsus,Semaglutide,892.0,988435.07,373.0
+2020,MO,Rybelsus,Semaglutide,1650.0,1568557.22,648.0
+2020,MS,Rybelsus,Semaglutide,891.0,938571.67,420.0
+2020,MT,Rybelsus,Semaglutide,106.0,102424.57,41.0
+2020,NC,Rybelsus,Semaglutide,3592.0,3696936.77,1470.0
+2020,ND,Rybelsus,Semaglutide,101.0,102824.46,47.0
+2020,NE,Rybelsus,Semaglutide,434.0,414354.03,160.0
+2020,NH,Rybelsus,Semaglutide,210.0,228326.79,79.0
+2020,NJ,Rybelsus,Semaglutide,2515.0,2932651.57,986.0
+2020,NM,Rybelsus,Semaglutide,261.0,281070.0,111.0
+2020,NV,Rybelsus,Semaglutide,441.0,513143.6,208.0
+2020,NY,Rybelsus,Semaglutide,6645.0,7139814.87,2624.0
+2020,OH,Rybelsus,Semaglutide,1780.0,1800383.89,694.0
+2020,OK,Rybelsus,Semaglutide,609.0,641703.68,269.0
+2020,OR,Rybelsus,Semaglutide,389.0,429843.56,152.0
+2020,PA,Rybelsus,Semaglutide,3458.0,3535324.21,1321.0
+2020,RI,Rybelsus,Semaglutide,126.0,121150.02,53.0
+2020,SC,Rybelsus,Semaglutide,1249.0,1385457.65,573.0
+2020,SD,Rybelsus,Semaglutide,171.0,174500.41,64.0
+2020,TN,Rybelsus,Semaglutide,2004.0,2101017.44,840.0
+2020,TX,Rybelsus,Semaglutide,5096.0,5712749.67,2276.0
+2020,US,Rybelsus,Semaglutide,68082.0,73433442.88,27820.0
+2020,UT,Rybelsus,Semaglutide,274.0,262801.98,98.0
+2020,VA,Rybelsus,Semaglutide,1120.0,1222957.14,483.0
+2020,VT,Rybelsus,Semaglutide,192.0,187643.77,61.0
+2020,WA,Rybelsus,Semaglutide,597.0,647073.61,240.0
+2020,WI,Rybelsus,Semaglutide,648.0,703185.81,249.0
+2020,WV,Rybelsus,Semaglutide,467.0,542423.95,207.0
+2020,WY,Rybelsus,Semaglutide,91.0,90224.7,38.0
+2020,AK,Trulicity,Dulaglutide,3077.0,4098545.16,637.0
+2020,AL,Trulicity,Dulaglutide,60258.0,68774856.58,11016.0
+2020,AR,Trulicity,Dulaglutide,22629.0,24524784.02,4025.0
+2020,AZ,Trulicity,Dulaglutide,41231.0,51746161.12,8369.0
+2020,CA,Trulicity,Dulaglutide,244996.0,275193765.06,41886.0
+2020,CO,Trulicity,Dulaglutide,24608.0,28932414.22,4674.0
+2020,CT,Trulicity,Dulaglutide,28071.0,35278163.57,5382.0
+2020,DC,Trulicity,Dulaglutide,5242.0,6289832.72,1077.0
+2020,DE,Trulicity,Dulaglutide,10789.0,15368581.87,2326.0
+2020,FL,Trulicity,Dulaglutide,146948.0,182402402.13,29694.0
+2020,GA,Trulicity,Dulaglutide,95207.0,111807664.49,17200.0
+2020,HI,Trulicity,Dulaglutide,7972.0,10984560.11,1629.0
+2020,IA,Trulicity,Dulaglutide,22083.0,23020623.99,3445.0
+2020,ID,Trulicity,Dulaglutide,16171.0,18093440.91,2819.0
+2020,IL,Trulicity,Dulaglutide,69867.0,83885268.2,12930.0
+2020,IN,Trulicity,Dulaglutide,72442.0,86644926.81,13322.0
+2020,KS,Trulicity,Dulaglutide,24067.0,26628880.2,4145.0
+2020,KY,Trulicity,Dulaglutide,46358.0,52041381.5,8358.0
+2020,LA,Trulicity,Dulaglutide,63704.0,70063841.84,11088.0
+2020,MA,Trulicity,Dulaglutide,108844.0,121530613.88,17559.0
+2020,MD,Trulicity,Dulaglutide,44522.0,59570081.56,8979.0
+2020,ME,Trulicity,Dulaglutide,14456.0,18115815.6,2774.0
+2020,MI,Trulicity,Dulaglutide,93052.0,111632144.44,17628.0
+2020,MN,Trulicity,Dulaglutide,35144.0,44074547.45,6468.0
+2020,MO,Trulicity,Dulaglutide,60361.0,66013897.1,10489.0
+2020,MS,Trulicity,Dulaglutide,29159.0,31728415.83,5134.0
+2020,MT,Trulicity,Dulaglutide,6583.0,7492120.66,1141.0
+2020,NC,Trulicity,Dulaglutide,105128.0,116979808.05,18504.0
+2020,ND,Trulicity,Dulaglutide,5534.0,5777563.41,892.0
+2020,NE,Trulicity,Dulaglutide,16418.0,17660490.86,2685.0
+2020,NH,Trulicity,Dulaglutide,10423.0,12520216.09,2021.0
+2020,NJ,Trulicity,Dulaglutide,64445.0,81494983.97,12110.0
+2020,NM,Trulicity,Dulaglutide,19760.0,22554203.15,3612.0
+2020,NV,Trulicity,Dulaglutide,20413.0,24853339.29,4085.0
+2020,NY,Trulicity,Dulaglutide,240464.0,273795479.25,40418.0
+2020,OH,Trulicity,Dulaglutide,124698.0,141894422.35,22665.0
+2020,OK,Trulicity,Dulaglutide,34588.0,40546599.69,6494.0
+2020,OR,Trulicity,Dulaglutide,26028.0,29250616.18,4632.0
+2020,PA,Trulicity,Dulaglutide,173039.0,185904858.39,28807.0
+2020,RI,Trulicity,Dulaglutide,7846.0,7710639.43,1323.0
+2020,SC,Trulicity,Dulaglutide,62229.0,72807906.77,11268.0
+2020,SD,Trulicity,Dulaglutide,5113.0,5683238.87,864.0
+2020,TN,Trulicity,Dulaglutide,80290.0,95582585.51,15748.0
+2020,TX,Trulicity,Dulaglutide,218796.0,277980328.82,43871.0
+2020,US,Trulicity,Dulaglutide,2822715.0,3284364934.7,497244.0
+2020,UT,Trulicity,Dulaglutide,17769.0,20654526.05,3327.0
+2020,VA,Trulicity,Dulaglutide,57615.0,63838400.37,10381.0
+2020,VT,Trulicity,Dulaglutide,5614.0,6448863.98,980.0
+2020,WA,Trulicity,Dulaglutide,33705.0,38757407.86,6203.0
+2020,WI,Trulicity,Dulaglutide,50526.0,56114824.58,8839.0
+2020,WV,Trulicity,Dulaglutide,25192.0,31372489.36,4698.0
+2020,WY,Trulicity,Dulaglutide,3464.0,3794574.95,569.0
+2020,AK,Victoza,Liraglutide,3694.0,5223518.06,958.0
+2020,AL,Victoza,Liraglutide,29499.0,36848976.74,6925.0
+2020,AR,Victoza,Liraglutide,16093.0,17967501.4,3585.0
+2020,AZ,Victoza,Liraglutide,27295.0,35954190.81,7048.0
+2020,CA,Victoza,Liraglutide,101113.0,130001242.57,23137.0
+2020,CO,Victoza,Liraglutide,14530.0,18971599.04,3668.0
+2020,CT,Victoza,Liraglutide,19440.0,28340870.72,4711.0
+2020,DC,Victoza,Liraglutide,1557.0,2224460.04,416.0
+2020,DE,Victoza,Liraglutide,4561.0,7317058.100000001,1148.0
+2020,FL,Victoza,Liraglutide,64716.0,91688563.72,16350.0
+2020,GA,Victoza,Liraglutide,36622.0,48248329.53,8639.0
+2020,HI,Victoza,Liraglutide,5803.0,9295923.379999999,1512.0
+2020,IA,Victoza,Liraglutide,20884.0,24105444.82,4122.0
+2020,ID,Victoza,Liraglutide,8798.0,9952552.43,1967.0
+2020,IL,Victoza,Liraglutide,50763.0,68473813.99000001,12041.0
+2020,IN,Victoza,Liraglutide,39251.0,53660805.400000006,9074.0
+2020,KS,Victoza,Liraglutide,18193.0,22506503.11,3925.0
+2020,KY,Victoza,Liraglutide,24465.0,31390444.18,5568.0
+2020,LA,Victoza,Liraglutide,26429.0,32081140.79,6143.0
+2020,MA,Victoza,Liraglutide,22702.0,31126204.950000003,5139.0
+2020,MD,Victoza,Liraglutide,16436.0,25596452.119999997,4252.0
+2020,ME,Victoza,Liraglutide,7135.0,10168210.99,1782.0
+2020,MI,Victoza,Liraglutide,50402.0,66920253.42,12103.0
+2020,MN,Victoza,Liraglutide,33572.0,44178589.34,7555.0
+2020,MO,Victoza,Liraglutide,39785.0,47670122.47,8574.0
+2020,MS,Victoza,Liraglutide,19313.0,23737437.86,4469.0
+2020,MT,Victoza,Liraglutide,7148.0,8834839.05,1555.0
+2020,NC,Victoza,Liraglutide,75074.0,94566465.56,17127.0
+2020,ND,Victoza,Liraglutide,6217.0,7829579.9799999995,1261.0
+2020,NE,Victoza,Liraglutide,8966.0,10626725.459999999,1771.0
+2020,NH,Victoza,Liraglutide,6553.0,8917353.94,1552.0
+2020,NJ,Victoza,Liraglutide,32945.0,47280641.75,7476.0
+2020,NM,Victoza,Liraglutide,9572.0,11771559.69,2185.0
+2020,NV,Victoza,Liraglutide,9111.0,13219909.760000002,2400.0
+2020,NY,Victoza,Liraglutide,101748.0,135361533.51999998,21775.0
+2020,OH,Victoza,Liraglutide,70191.0,87690945.94,15493.0
+2020,OK,Victoza,Liraglutide,19665.0,24896297.44,4571.0
+2020,OR,Victoza,Liraglutide,17546.0,21667168.310000002,4118.0
+2020,PA,Victoza,Liraglutide,77283.0,97704048.61999999,16128.0
+2020,RI,Victoza,Liraglutide,3514.0,4227162.1,753.0
+2020,SC,Victoza,Liraglutide,27688.0,37685360.87,6591.0
+2020,SD,Victoza,Liraglutide,4122.0,5015458.25,896.0
+2020,TN,Victoza,Liraglutide,33063.0,44359502.03,8234.0
+2020,TX,Victoza,Liraglutide,111372.0,157997077.87,28127.0
+2020,US,Victoza,Liraglutide,1441017.0,1895099465.74,326390.0
+2020,UT,Victoza,Liraglutide,8613.0,10809363.84,2101.0
+2020,VA,Victoza,Liraglutide,30943.0,42602832.61,7534.0
+2020,VT,Victoza,Liraglutide,3789.0,5379070.41,871.0
+2020,WA,Victoza,Liraglutide,30791.0,38974266.5,7471.0
+2020,WI,Victoza,Liraglutide,26207.0,33148030.65,5875.0
+2020,WV,Victoza,Liraglutide,10835.0,15284215.07,2603.0
+2020,WY,Victoza,Liraglutide,2388.0,2884947.99,541.0
+2021,AZ,Adlyxin,Lixisenatide,13.0,9233.91,
+2021,CA,Adlyxin,Lixisenatide,12.0,9552.68,
+2021,NJ,Adlyxin,Lixisenatide,30.0,30166.63,
+2021,NY,Adlyxin,Lixisenatide,12.0,14586.62,
+2021,US,Adlyxin,Lixisenatide,116.0,107206.69,27.0
+2021,WI,Adlyxin,Lixisenatide,14.0,10084.86,
+2021,AK,Bydureon,Exenatide Microspheres,53.0,73746.29,33.0
+2021,AL,Bydureon,Exenatide Microspheres,682.0,754507.76,325.0
+2021,AR,Bydureon,Exenatide Microspheres,553.0,571192.0,259.0
+2021,AZ,Bydureon,Exenatide Microspheres,1088.0,1237166.71,580.0
+2021,CA,Bydureon,Exenatide Microspheres,4043.0,4382179.37,1895.0
+2021,CO,Bydureon,Exenatide Microspheres,1024.0,1204303.4,542.0
+2021,CT,Bydureon,Exenatide Microspheres,452.0,512871.04,234.0
+2021,DC,Bydureon,Exenatide Microspheres,202.0,211300.95,96.0
+2021,DE,Bydureon,Exenatide Microspheres,169.0,214348.19,97.0
+2021,FL,Bydureon,Exenatide Microspheres,3667.0,4080913.89,1754.0
+2021,GA,Bydureon,Exenatide Microspheres,1691.0,1830698.3,743.0
+2021,HI,Bydureon,Exenatide Microspheres,100.0,122018.7,49.0
+2021,IA,Bydureon,Exenatide Microspheres,900.0,893664.02,398.0
+2021,ID,Bydureon,Exenatide Microspheres,487.0,465457.49,209.0
+2021,IL,Bydureon,Exenatide Microspheres,1858.0,2164538.92,919.0
+2021,IN,Bydureon,Exenatide Microspheres,1314.0,1497065.64,661.0
+2021,KS,Bydureon,Exenatide Microspheres,443.0,465297.49,198.0
+2021,KY,Bydureon,Exenatide Microspheres,1269.0,1391292.14,590.0
+2021,LA,Bydureon,Exenatide Microspheres,1080.0,1071704.83,494.0
+2021,MA,Bydureon,Exenatide Microspheres,771.0,827122.66,364.0
+2021,MD,Bydureon,Exenatide Microspheres,499.0,638387.17,246.0
+2021,ME,Bydureon,Exenatide Microspheres,309.0,367018.93,159.0
+2021,MI,Bydureon,Exenatide Microspheres,2507.0,3027320.15,1420.0
+2021,MN,Bydureon,Exenatide Microspheres,949.0,1016166.28,454.0
+2021,MO,Bydureon,Exenatide Microspheres,1584.0,1591863.55,720.0
+2021,MS,Bydureon,Exenatide Microspheres,662.0,663412.11,278.0
+2021,MT,Bydureon,Exenatide Microspheres,332.0,352854.07,155.0
+2021,NC,Bydureon,Exenatide Microspheres,2416.0,2529350.19,1101.0
+2021,ND,Bydureon,Exenatide Microspheres,161.0,167790.67,75.0
+2021,NE,Bydureon,Exenatide Microspheres,405.0,407209.6,189.0
+2021,NH,Bydureon,Exenatide Microspheres,216.0,237558.2,110.0
+2021,NJ,Bydureon,Exenatide Microspheres,1311.0,1437836.52,598.0
+2021,NM,Bydureon,Exenatide Microspheres,368.0,391425.29,160.0
+2021,NV,Bydureon,Exenatide Microspheres,233.0,298256.06,131.0
+2021,NY,Bydureon,Exenatide Microspheres,2633.0,2980310.32,1243.0
+2021,OH,Bydureon,Exenatide Microspheres,2865.0,3359283.48,1444.0
+2021,OK,Bydureon,Exenatide Microspheres,627.0,681141.1,306.0
+2021,OR,Bydureon,Exenatide Microspheres,745.0,797054.49,363.0
+2021,PA,Bydureon,Exenatide Microspheres,1423.0,1609630.21,673.0
+2021,RI,Bydureon,Exenatide Microspheres,98.0,115619.08,45.0
+2021,SC,Bydureon,Exenatide Microspheres,870.0,925116.25,385.0
+2021,SD,Bydureon,Exenatide Microspheres,220.0,214259.67,86.0
+2021,TN,Bydureon,Exenatide Microspheres,1845.0,2039742.82,921.0
+2021,TX,Bydureon,Exenatide Microspheres,4777.0,5862710.23,2486.0
+2021,US,Bydureon,Exenatide Microspheres,54849.0,61049405.31,26390.0
+2021,UT,Bydureon,Exenatide Microspheres,355.0,387466.89,180.0
+2021,VA,Bydureon,Exenatide Microspheres,1038.0,1127248.39,505.0
+2021,VT,Bydureon,Exenatide Microspheres,103.0,113698.97,49.0
+2021,WA,Bydureon,Exenatide Microspheres,1108.0,1264048.39,590.0
+2021,WI,Bydureon,Exenatide Microspheres,1500.0,1619523.17,699.0
+2021,WV,Bydureon,Exenatide Microspheres,378.0,431329.95,183.0
+2021,WY,Bydureon,Exenatide Microspheres,131.0,127272.51,60.0
+2021,AK,Bydureon Bcise,Exenatide Microspheres,356.0,495745.16,88.0
+2021,AL,Bydureon Bcise,Exenatide Microspheres,5973.0,6862459.66,1202.0
+2021,AR,Bydureon Bcise,Exenatide Microspheres,3390.0,3440836.99,638.0
+2021,AZ,Bydureon Bcise,Exenatide Microspheres,5769.0,7674681.96,1386.0
+2021,CA,Bydureon Bcise,Exenatide Microspheres,24875.0,29327152.58,5183.0
+2021,CO,Bydureon Bcise,Exenatide Microspheres,3720.0,4543495.02,855.0
+2021,CT,Bydureon Bcise,Exenatide Microspheres,2191.0,2956922.66,487.0
+2021,DC,Bydureon Bcise,Exenatide Microspheres,482.0,571988.04,115.0
+2021,DE,Bydureon Bcise,Exenatide Microspheres,1009.0,1378795.74,232.0
+2021,FL,Bydureon Bcise,Exenatide Microspheres,20505.0,24934341.76,4727.0
+2021,GA,Bydureon Bcise,Exenatide Microspheres,8656.0,10913387.88,1926.0
+2021,HI,Bydureon Bcise,Exenatide Microspheres,784.0,1095488.15,187.0
+2021,IA,Bydureon Bcise,Exenatide Microspheres,5559.0,5837668.41,986.0
+2021,ID,Bydureon Bcise,Exenatide Microspheres,2454.0,2500760.86,450.0
+2021,IL,Bydureon Bcise,Exenatide Microspheres,10906.0,13210775.7,2294.0
+2021,IN,Bydureon Bcise,Exenatide Microspheres,8395.0,10929759.01,1870.0
+2021,KS,Bydureon Bcise,Exenatide Microspheres,2849.0,3053530.43,509.0
+2021,KY,Bydureon Bcise,Exenatide Microspheres,8022.0,9288435.52,1641.0
+2021,LA,Bydureon Bcise,Exenatide Microspheres,5077.0,5368145.76,983.0
+2021,MA,Bydureon Bcise,Exenatide Microspheres,2908.0,3512470.4,627.0
+2021,MD,Bydureon Bcise,Exenatide Microspheres,2445.0,3322929.88,572.0
+2021,ME,Bydureon Bcise,Exenatide Microspheres,1117.0,1474265.22,255.0
+2021,MI,Bydureon Bcise,Exenatide Microspheres,15580.0,19961875.45,3505.0
+2021,MN,Bydureon Bcise,Exenatide Microspheres,4190.0,4786765.01,892.0
+2021,MO,Bydureon Bcise,Exenatide Microspheres,8013.0,8624404.6,1506.0
+2021,MS,Bydureon Bcise,Exenatide Microspheres,4367.0,4550293.74,822.0
+2021,MT,Bydureon Bcise,Exenatide Microspheres,1520.0,1615402.56,288.0
+2021,NC,Bydureon Bcise,Exenatide Microspheres,12158.0,13710839.8,2528.0
+2021,ND,Bydureon Bcise,Exenatide Microspheres,1157.0,1230471.36,198.0
+2021,NE,Bydureon Bcise,Exenatide Microspheres,2364.0,2442739.96,414.0
+2021,NH,Bydureon Bcise,Exenatide Microspheres,1006.0,1091488.18,196.0
+2021,NJ,Bydureon Bcise,Exenatide Microspheres,10533.0,12652982.6,2206.0
+2021,NM,Bydureon Bcise,Exenatide Microspheres,2143.0,2374628.94,456.0
+2021,NV,Bydureon Bcise,Exenatide Microspheres,2126.0,2788394.31,536.0
+2021,NY,Bydureon Bcise,Exenatide Microspheres,18316.0,21950357.82,3705.0
+2021,OH,Bydureon Bcise,Exenatide Microspheres,15213.0,18579727.66,3157.0
+2021,OK,Bydureon Bcise,Exenatide Microspheres,3933.0,4081845.79,778.0
+2021,OR,Bydureon Bcise,Exenatide Microspheres,3637.0,4047728.74,735.0
+2021,PA,Bydureon Bcise,Exenatide Microspheres,6433.0,7862947.69,1346.0
+2021,RI,Bydureon Bcise,Exenatide Microspheres,427.0,509919.4,88.0
+2021,SC,Bydureon Bcise,Exenatide Microspheres,5304.0,6616648.2,1195.0
+2021,SD,Bydureon Bcise,Exenatide Microspheres,1406.0,1496923.46,260.0
+2021,TN,Bydureon Bcise,Exenatide Microspheres,11386.0,13153430.22,2490.0
+2021,TX,Bydureon Bcise,Exenatide Microspheres,32545.0,44936300.07,8018.0
+2021,US,Bydureon Bcise,Exenatide Microspheres,316105.0,379150013.15,66295.0
+2021,UT,Bydureon Bcise,Exenatide Microspheres,2091.0,2296456.96,444.0
+2021,VA,Bydureon Bcise,Exenatide Microspheres,5463.0,6643448.39,1178.0
+2021,VT,Bydureon Bcise,Exenatide Microspheres,270.0,305784.62,66.0
+2021,WA,Bydureon Bcise,Exenatide Microspheres,6033.0,6714494.29,1272.0
+2021,WI,Bydureon Bcise,Exenatide Microspheres,5962.0,6510411.73,1145.0
+2021,WV,Bydureon Bcise,Exenatide Microspheres,1591.0,1823772.06,338.0
+2021,WY,Bydureon Bcise,Exenatide Microspheres,470.0,459264.09,88.0
+2021,AK,Byetta,Exenatide,40.0,58547.38,11.0
+2021,AL,Byetta,Exenatide,315.0,445894.06,80.0
+2021,AR,Byetta,Exenatide,192.0,222229.61,38.0
+2021,AZ,Byetta,Exenatide,506.0,707382.52,121.0
+2021,CA,Byetta,Exenatide,1983.0,2644032.5,431.0
+2021,CO,Byetta,Exenatide,617.0,847261.84,147.0
+2021,CT,Byetta,Exenatide,332.0,532312.98,85.0
+2021,DC,Byetta,Exenatide,50.0,65622.82,
+2021,DE,Byetta,Exenatide,133.0,201722.7,32.0
+2021,FL,Byetta,Exenatide,1849.0,2402464.32,410.0
+2021,GA,Byetta,Exenatide,672.0,892641.44,130.0
+2021,HI,Byetta,Exenatide,55.0,78194.6,16.0
+2021,IA,Byetta,Exenatide,418.0,471447.3,72.0
+2021,ID,Byetta,Exenatide,303.0,372561.7,61.0
+2021,IL,Byetta,Exenatide,909.0,1196776.78,228.0
+2021,IN,Byetta,Exenatide,607.0,949505.42,155.0
+2021,KS,Byetta,Exenatide,257.0,266861.48,48.0
+2021,KY,Byetta,Exenatide,542.0,638601.27,120.0
+2021,LA,Byetta,Exenatide,358.0,406315.04,76.0
+2021,MA,Byetta,Exenatide,559.0,827194.56,136.0
+2021,MD,Byetta,Exenatide,308.0,463331.94,70.0
+2021,ME,Byetta,Exenatide,169.0,269324.54,49.0
+2021,MI,Byetta,Exenatide,1327.0,1981650.03,330.0
+2021,MN,Byetta,Exenatide,570.0,738405.85,115.0
+2021,MO,Byetta,Exenatide,850.0,1031752.52,174.0
+2021,MS,Byetta,Exenatide,217.0,256468.59,47.0
+2021,MT,Byetta,Exenatide,70.0,86414.05,18.0
+2021,NC,Byetta,Exenatide,836.0,1056231.42,188.0
+2021,ND,Byetta,Exenatide,77.0,92908.08,15.0
+2021,NE,Byetta,Exenatide,100.0,144374.06,29.0
+2021,NH,Byetta,Exenatide,152.0,244110.29,44.0
+2021,NJ,Byetta,Exenatide,802.0,1257794.28,189.0
+2021,NM,Byetta,Exenatide,190.0,287213.42,50.0
+2021,NV,Byetta,Exenatide,121.0,185178.39,35.0
+2021,NY,Byetta,Exenatide,1928.0,2617376.05,420.0
+2021,OH,Byetta,Exenatide,2172.0,3003201.53,479.0
+2021,OK,Byetta,Exenatide,250.0,282572.41,50.0
+2021,OR,Byetta,Exenatide,415.0,543764.63,89.0
+2021,PA,Byetta,Exenatide,962.0,1371593.76,213.0
+2021,RI,Byetta,Exenatide,61.0,78740.28,11.0
+2021,SC,Byetta,Exenatide,633.0,801074.39,129.0
+2021,SD,Byetta,Exenatide,45.0,48338.38,
+2021,TN,Byetta,Exenatide,973.0,1157907.76,202.0
+2021,TX,Byetta,Exenatide,1773.0,2418129.78,413.0
+2021,US,Byetta,Exenatide,28345.0,37987905.49,6282.0
+2021,UT,Byetta,Exenatide,164.0,236023.2,41.0
+2021,VA,Byetta,Exenatide,503.0,647085.8,120.0
+2021,VT,Byetta,Exenatide,127.0,155907.51,27.0
+2021,WA,Byetta,Exenatide,988.0,1261061.15,253.0
+2021,WI,Byetta,Exenatide,621.0,749388.42,140.0
+2021,WV,Byetta,Exenatide,168.0,222748.42,40.0
+2021,WY,Byetta,Exenatide,22.0,24396.62,
+2021,AK,Ozempic,Semaglutide,3718.0,5131194.02,948.0
+2021,AL,Ozempic,Semaglutide,59883.0,73870972.58,13520.0
+2021,AR,Ozempic,Semaglutide,18534.0,20841310.1,4109.0
+2021,AZ,Ozempic,Semaglutide,26133.0,35663977.74,6839.0
+2021,CA,Ozempic,Semaglutide,147256.0,183162964.18,33240.0
+2021,CO,Ozempic,Semaglutide,11954.0,16042030.98,3048.0
+2021,CT,Ozempic,Semaglutide,28067.0,40756357.79,6789.0
+2021,DC,Ozempic,Semaglutide,2682.0,3599547.68,707.0
+2021,DE,Ozempic,Semaglutide,7591.0,11791790.6,1955.0
+2021,FL,Ozempic,Semaglutide,131444.0,182016357.95,33858.0
+2021,GA,Ozempic,Semaglutide,69752.0,94356101.61,16797.0
+2021,HI,Ozempic,Semaglutide,9024.0,14747105.03,2334.0
+2021,IA,Ozempic,Semaglutide,32916.0,38252957.54,6468.0
+2021,ID,Ozempic,Semaglutide,10932.0,12601959.05,2429.0
+2021,IL,Ozempic,Semaglutide,65296.0,89111039.45,15510.0
+2021,IN,Ozempic,Semaglutide,53991.0,71688435.56,12761.0
+2021,KS,Ozempic,Semaglutide,23192.0,27846547.68,4930.0
+2021,KY,Ozempic,Semaglutide,39194.0,50207493.9,8938.0
+2021,LA,Ozempic,Semaglutide,35469.0,42426956.54,7885.0
+2021,MA,Ozempic,Semaglutide,36739.0,47055807.29,7880.0
+2021,MD,Ozempic,Semaglutide,26672.0,40062480.68,7030.0
+2021,ME,Ozempic,Semaglutide,4943.0,6673984.9,1256.0
+2021,MI,Ozempic,Semaglutide,49013.0,62770677.9,11840.0
+2021,MN,Ozempic,Semaglutide,32739.0,41370202.69,6773.0
+2021,MO,Ozempic,Semaglutide,53527.0,64553197.12,11795.0
+2021,MS,Ozempic,Semaglutide,31410.0,38681731.93,7155.0
+2021,MT,Ozempic,Semaglutide,6183.0,7477986.33,1364.0
+2021,NC,Ozempic,Semaglutide,119499.0,149367485.52,26010.0
+2021,ND,Ozempic,Semaglutide,8261.0,9756185.66,1584.0
+2021,NE,Ozempic,Semaglutide,11777.0,13229519.45,2281.0
+2021,NH,Ozempic,Semaglutide,6031.0,7754229.09,1381.0
+2021,NJ,Ozempic,Semaglutide,47422.0,66594595.09,11293.0
+2021,NM,Ozempic,Semaglutide,8016.0,9566355.39,1949.0
+2021,NV,Ozempic,Semaglutide,13265.0,18118503.95,3318.0
+2021,NY,Ozempic,Semaglutide,154440.0,205505471.86,34021.0
+2021,OH,Ozempic,Semaglutide,56534.0,71616916.31,13053.0
+2021,OK,Ozempic,Semaglutide,28964.0,32525224.44,6133.0
+2021,OR,Ozempic,Semaglutide,15865.0,20331835.48,3672.0
+2021,PA,Ozempic,Semaglutide,111471.0,136388916.32,24184.0
+2021,RI,Ozempic,Semaglutide,4097.0,4733316.2,937.0
+2021,SC,Ozempic,Semaglutide,43594.0,56570648.9,10429.0
+2021,SD,Ozempic,Semaglutide,7485.0,8869419.43,1559.0
+2021,TN,Ozempic,Semaglutide,57453.0,75356311.23,14314.0
+2021,TX,Ozempic,Semaglutide,176688.0,247316183.18,45415.0
+2021,US,Ozempic,Semaglutide,2015882.0,2621325769.7,458557.0
+2021,UT,Ozempic,Semaglutide,6214.0,7544758.02,1478.0
+2021,VA,Ozempic,Semaglutide,35361.0,47602754.08,8828.0
+2021,VT,Ozempic,Semaglutide,4039.0,5570933.77,967.0
+2021,WA,Ozempic,Semaglutide,26685.0,34295176.86,6261.0
+2021,WI,Ozempic,Semaglutide,29547.0,37270312.01,6478.0
+2021,WV,Ozempic,Semaglutide,19676.0,26676738.79,4642.0
+2021,WY,Ozempic,Semaglutide,2706.0,3112649.64,586.0
+2021,AK,Rybelsus,Semaglutide,542.0,753352.59,156.0
+2021,AL,Rybelsus,Semaglutide,10986.0,12664192.82,3140.0
+2021,AR,Rybelsus,Semaglutide,2689.0,3058464.69,720.0
+2021,AZ,Rybelsus,Semaglutide,4545.0,6145914.95,1530.0
+2021,CA,Rybelsus,Semaglutide,43110.0,53330787.01,12633.0
+2021,CO,Rybelsus,Semaglutide,2059.0,2607626.86,632.0
+2021,CT,Rybelsus,Semaglutide,3762.0,4951647.21,1108.0
+2021,DC,Rybelsus,Semaglutide,482.0,659826.21,161.0
+2021,DE,Rybelsus,Semaglutide,1034.0,1420477.71,319.0
+2021,FL,Rybelsus,Semaglutide,24019.0,31272801.27,7779.0
+2021,GA,Rybelsus,Semaglutide,14851.0,19436529.88,4433.0
+2021,HI,Rybelsus,Semaglutide,2200.0,3095437.09,689.0
+2021,IA,Rybelsus,Semaglutide,3013.0,3471328.19,819.0
+2021,ID,Rybelsus,Semaglutide,1309.0,1476132.05,375.0
+2021,IL,Rybelsus,Semaglutide,11212.0,14109535.56,3463.0
+2021,IN,Rybelsus,Semaglutide,7918.0,9653328.91,2332.0
+2021,KS,Rybelsus,Semaglutide,3066.0,3487027.58,814.0
+2021,KY,Rybelsus,Semaglutide,7214.0,8554345.32,2146.0
+2021,LA,Rybelsus,Semaglutide,6772.0,7631810.12,1930.0
+2021,MA,Rybelsus,Semaglutide,4889.0,5723260.91,1392.0
+2021,MD,Rybelsus,Semaglutide,4404.0,6179145.02,1467.0
+2021,ME,Rybelsus,Semaglutide,1529.0,2045852.63,484.0
+2021,MI,Rybelsus,Semaglutide,8585.0,10861738.5,2724.0
+2021,MN,Rybelsus,Semaglutide,5362.0,6758825.34,1517.0
+2021,MO,Rybelsus,Semaglutide,8165.0,9081873.82,2205.0
+2021,MS,Rybelsus,Semaglutide,5273.0,6266847.64,1542.0
+2021,MT,Rybelsus,Semaglutide,809.0,944565.65,228.0
+2021,NC,Rybelsus,Semaglutide,20284.0,23703020.24,5887.0
+2021,ND,Rybelsus,Semaglutide,895.0,995850.08,250.0
+2021,NE,Rybelsus,Semaglutide,2141.0,2370616.65,519.0
+2021,NH,Rybelsus,Semaglutide,970.0,1210904.58,292.0
+2021,NJ,Rybelsus,Semaglutide,11081.0,14655893.09,3345.0
+2021,NM,Rybelsus,Semaglutide,1446.0,1818125.95,466.0
+2021,NV,Rybelsus,Semaglutide,2410.0,3316563.45,827.0
+2021,NY,Rybelsus,Semaglutide,35475.0,43778912.31,9659.0
+2021,OH,Rybelsus,Semaglutide,10265.0,11909117.25,2970.0
+2021,OK,Rybelsus,Semaglutide,3615.0,4297146.39,1053.0
+2021,OR,Rybelsus,Semaglutide,2234.0,2897505.35,635.0
+2021,PA,Rybelsus,Semaglutide,16953.0,19293109.18,4745.0
+2021,RI,Rybelsus,Semaglutide,1014.0,1059790.17,292.0
+2021,SC,Rybelsus,Semaglutide,6941.0,8718793.0,2191.0
+2021,SD,Rybelsus,Semaglutide,1000.0,1121565.96,254.0
+2021,TN,Rybelsus,Semaglutide,9736.0,11520092.22,2872.0
+2021,TX,Rybelsus,Semaglutide,30681.0,40205422.41,10354.0
+2021,US,Rybelsus,Semaglutide,367757.0,454460613.28,108200.0
+2021,UT,Rybelsus,Semaglutide,1159.0,1379003.26,329.0
+2021,VA,Rybelsus,Semaglutide,6330.0,7994835.08,2027.0
+2021,VT,Rybelsus,Semaglutide,765.0,949309.08,221.0
+2021,WA,Rybelsus,Semaglutide,4526.0,5560356.69,1352.0
+2021,WI,Rybelsus,Semaglutide,4144.0,5067881.49,1168.0
+2021,WV,Rybelsus,Semaglutide,2791.0,3662249.05,863.0
+2021,WY,Rybelsus,Semaglutide,505.0,592137.15,125.0
+2021,PA,Saxenda,Liraglutide,18.0,16921.56,
+2021,US,Saxenda,Liraglutide,27.0,28734.51,
+2021,AK,Trulicity,Dulaglutide,4485.0,6669167.63,972.0
+2021,AL,Trulicity,Dulaglutide,78250.0,95716804.42,14552.0
+2021,AR,Trulicity,Dulaglutide,29314.0,35142105.79,5459.0
+2021,AZ,Trulicity,Dulaglutide,55072.0,76784024.88,11938.0
+2021,CA,Trulicity,Dulaglutide,323277.0,395589714.59,56988.0
+2021,CO,Trulicity,Dulaglutide,36579.0,47891184.36,7278.0
+2021,CT,Trulicity,Dulaglutide,40013.0,54825466.07,7678.0
+2021,DC,Trulicity,Dulaglutide,7596.0,9888133.16,1534.0
+2021,DE,Trulicity,Dulaglutide,12710.0,20245608.83,2807.0
+2021,FL,Trulicity,Dulaglutide,193284.0,257394936.63,39584.0
+2021,GA,Trulicity,Dulaglutide,114166.0,151770373.73,21666.0
+2021,HI,Trulicity,Dulaglutide,10985.0,15915067.59,2277.0
+2021,IA,Trulicity,Dulaglutide,29359.0,33779487.21,4827.0
+2021,ID,Trulicity,Dulaglutide,19596.0,23950838.89,3567.0
+2021,IL,Trulicity,Dulaglutide,94800.0,124422191.55,17861.0
+2021,IN,Trulicity,Dulaglutide,96856.0,124904716.92,17785.0
+2021,KS,Trulicity,Dulaglutide,31298.0,37227471.45,5418.0
+2021,KY,Trulicity,Dulaglutide,63535.0,78179772.29,11926.0
+2021,LA,Trulicity,Dulaglutide,83299.0,99074311.14,15069.0
+2021,MA,Trulicity,Dulaglutide,149442.0,179555280.7,24779.0
+2021,MD,Trulicity,Dulaglutide,56919.0,83036763.04,11719.0
+2021,ME,Trulicity,Dulaglutide,20882.0,28566013.29,4069.0
+2021,MI,Trulicity,Dulaglutide,132330.0,173239095.01,26603.0
+2021,MN,Trulicity,Dulaglutide,47189.0,63802058.06,8728.0
+2021,MO,Trulicity,Dulaglutide,75418.0,91304457.61,13414.0
+2021,MS,Trulicity,Dulaglutide,34886.0,41858888.16,6460.0
+2021,MT,Trulicity,Dulaglutide,8790.0,10697071.65,1581.0
+2021,NC,Trulicity,Dulaglutide,128693.0,156834318.6,23121.0
+2021,ND,Trulicity,Dulaglutide,6738.0,7711902.1,1081.0
+2021,NE,Trulicity,Dulaglutide,21831.0,25383088.12,3682.0
+2021,NH,Trulicity,Dulaglutide,16037.0,20228144.27,2986.0
+2021,NJ,Trulicity,Dulaglutide,80351.0,111772816.22,15277.0
+2021,NM,Trulicity,Dulaglutide,26423.0,32619437.22,4942.0
+2021,NV,Trulicity,Dulaglutide,26054.0,35507435.25,5418.0
+2021,NY,Trulicity,Dulaglutide,304921.0,385209202.86,52546.0
+2021,OH,Trulicity,Dulaglutide,174972.0,215766395.38,31853.0
+2021,OK,Trulicity,Dulaglutide,45727.0,58082179.49,8764.0
+2021,OR,Trulicity,Dulaglutide,36506.0,45275119.03,6632.0
+2021,PA,Trulicity,Dulaglutide,226656.0,262036440.04,37293.0
+2021,RI,Trulicity,Dulaglutide,11681.0,12482718.93,2011.0
+2021,SC,Trulicity,Dulaglutide,74653.0,96656362.73,13982.0
+2021,SD,Trulicity,Dulaglutide,6739.0,8295144.93,1225.0
+2021,TN,Trulicity,Dulaglutide,97552.0,125166938.61,19052.0
+2021,TX,Trulicity,Dulaglutide,271316.0,378864408.76,55628.0
+2021,US,Trulicity,Dulaglutide,3703271.0,4701027070.3,663687.0
+2021,UT,Trulicity,Dulaglutide,23826.0,30030194.21,4628.0
+2021,VA,Trulicity,Dulaglutide,78638.0,94896410.93,14413.0
+2021,VT,Trulicity,Dulaglutide,7852.0,10141307.14,1468.0
+2021,WA,Trulicity,Dulaglutide,46727.0,58950622.85,8835.0
+2021,WI,Trulicity,Dulaglutide,76986.0,94359660.71,13550.0
+2021,WV,Trulicity,Dulaglutide,32177.0,43339382.21,6076.0
+2021,WY,Trulicity,Dulaglutide,4228.0,5117351.17,749.0
+2021,AK,Victoza,Liraglutide,2937.0,4699502.17,802.0
+2021,AL,Victoza,Liraglutide,23012.0,31093470.060000002,5623.0
+2021,AR,Victoza,Liraglutide,14659.0,17937003.13,3259.0
+2021,AZ,Victoza,Liraglutide,24133.0,34937827.03,6556.0
+2021,CA,Victoza,Liraglutide,88993.0,121079330.12,21467.0
+2021,CO,Victoza,Liraglutide,13382.0,18903241.43,3551.0
+2021,CT,Victoza,Liraglutide,16220.0,25626720.849999998,4093.0
+2021,DC,Victoza,Liraglutide,1331.0,2045237.54,388.0
+2021,DE,Victoza,Liraglutide,3505.0,6108936.289999999,915.0
+2021,FL,Victoza,Liraglutide,51989.0,79449175.22,13854.0
+2021,GA,Victoza,Liraglutide,29831.0,42766163.33,7300.0
+2021,HI,Victoza,Liraglutide,4858.0,8165296.63,1321.0
+2021,IA,Victoza,Liraglutide,17730.0,22753883.81,3606.0
+2021,ID,Victoza,Liraglutide,7876.0,9507486.73,1789.0
+2021,IL,Victoza,Liraglutide,47422.0,69595668.14,11939.0
+2021,IN,Victoza,Liraglutide,33364.0,50456730.849999994,8058.0
+2021,KS,Victoza,Liraglutide,15682.0,21162663.619999997,3475.0
+2021,KY,Victoza,Liraglutide,21333.0,29763873.89,5112.0
+2021,LA,Victoza,Liraglutide,23035.0,29924003.98,5556.0
+2021,MA,Victoza,Liraglutide,18869.0,27895062.81,4639.0
+2021,MD,Victoza,Liraglutide,13779.0,22662473.410000004,3746.0
+2021,ME,Victoza,Liraglutide,6407.0,9940208.43,1681.0
+2021,MI,Victoza,Liraglutide,45902.0,66118127.32,11451.0
+2021,MN,Victoza,Liraglutide,32279.0,45167777.349999994,7372.0
+2021,MO,Victoza,Liraglutide,35152.0,45425730.78,7825.0
+2021,MS,Victoza,Liraglutide,15830.0,21236586.47,3807.0
+2021,MT,Victoza,Liraglutide,6338.0,8319424.17,1442.0
+2021,NC,Victoza,Liraglutide,62318.0,85110993.56,14785.0
+2021,ND,Victoza,Liraglutide,5701.0,7538773.6,1127.0
+2021,NE,Victoza,Liraglutide,7473.0,9532679.59,1562.0
+2021,NH,Victoza,Liraglutide,5953.0,8714155.120000001,1509.0
+2021,NJ,Victoza,Liraglutide,27233.0,41328994.190000005,6299.0
+2021,NM,Victoza,Liraglutide,7686.0,10286498.49,1912.0
+2021,NV,Victoza,Liraglutide,7172.0,11300619.180000002,1987.0
+2021,NY,Victoza,Liraglutide,82136.0,120200236.30000001,18371.0
+2021,OH,Victoza,Liraglutide,61368.0,83411658.36999999,13903.0
+2021,OK,Victoza,Liraglutide,16740.0,22752274.56,4027.0
+2021,OR,Victoza,Liraglutide,16161.0,21783159.4,3966.0
+2021,PA,Victoza,Liraglutide,62858.0,85913159.35000001,13670.0
+2021,RI,Victoza,Liraglutide,3079.0,3961814.19,699.0
+2021,SC,Victoza,Liraglutide,23246.0,34183338.01,5797.0
+2021,SD,Victoza,Liraglutide,3599.0,4806261.21,810.0
+2021,TN,Victoza,Liraglutide,27632.0,40007142.28,7089.0
+2021,TX,Victoza,Liraglutide,92099.0,142652562.31,24688.0
+2021,US,Victoza,Liraglutide,1234578.0,1756902008.44,292058.0
+2021,UT,Victoza,Liraglutide,7013.0,9721877.89,1787.0
+2021,VA,Victoza,Liraglutide,28061.0,41482740.95,7220.0
+2021,VT,Victoza,Liraglutide,3788.0,5621322.89,888.0
+2021,WA,Victoza,Liraglutide,31172.0,42714756.57,8052.0
+2021,WI,Victoza,Liraglutide,23276.0,32288852.91,5466.0
+2021,WV,Victoza,Liraglutide,8934.0,13848165.860000001,2305.0
+2021,WY,Victoza,Liraglutide,2146.0,2837028.41,517.0
+2022,AZ,Adlyxin,Lixisenatide,12.0,8715.96,
+2022,CA,Adlyxin,Lixisenatide,14.0,9632.45,
+2022,OR,Adlyxin,Lixisenatide,12.0,7343.94,
+2022,US,Adlyxin,Lixisenatide,68.0,55722.61,23.0
+2022,AL,Bydureon,Exenatide Microspheres,19.0,15043.95,15.0
+2022,AR,Bydureon,Exenatide Microspheres,11.0,12141.8,
+2022,CA,Bydureon,Exenatide Microspheres,78.0,69959.57,34.0
+2022,FL,Bydureon,Exenatide Microspheres,33.0,32359.39,24.0
+2022,GA,Bydureon,Exenatide Microspheres,42.0,35352.6,17.0
+2022,IA,Bydureon,Exenatide Microspheres,14.0,11260.3,
+2022,IL,Bydureon,Exenatide Microspheres,15.0,11835.52,12.0
+2022,KY,Bydureon,Exenatide Microspheres,24.0,24427.55,14.0
+2022,MI,Bydureon,Exenatide Microspheres,15.0,15346.58,
+2022,MS,Bydureon,Exenatide Microspheres,18.0,17799.81,11.0
+2022,MT,Bydureon,Exenatide Microspheres,11.0,8325.02,
+2022,NJ,Bydureon,Exenatide Microspheres,14.0,19763.24,12.0
+2022,NY,Bydureon,Exenatide Microspheres,42.0,40312.02,24.0
+2022,OH,Bydureon,Exenatide Microspheres,26.0,24616.84,15.0
+2022,PA,Bydureon,Exenatide Microspheres,20.0,17831.94,13.0
+2022,TN,Bydureon,Exenatide Microspheres,25.0,28106.6,16.0
+2022,TX,Bydureon,Exenatide Microspheres,44.0,40519.51,26.0
+2022,US,Bydureon,Exenatide Microspheres,648.0,606900.63,363.0
+2022,VA,Bydureon,Exenatide Microspheres,18.0,20692.32,
+2022,WI,Bydureon,Exenatide Microspheres,37.0,38005.14,
+2022,AK,Bydureon Bcise,Exenatide Microspheres,354.0,525887.99,80.0
+2022,AL,Bydureon Bcise,Exenatide Microspheres,4894.0,6059661.74,980.0
+2022,AR,Bydureon Bcise,Exenatide Microspheres,3026.0,3269519.26,495.0
+2022,AZ,Bydureon Bcise,Exenatide Microspheres,5044.0,7140991.58,1143.0
+2022,CA,Bydureon Bcise,Exenatide Microspheres,20394.0,25620949.22,3989.0
+2022,CO,Bydureon Bcise,Exenatide Microspheres,3185.0,4231141.36,646.0
+2022,CT,Bydureon Bcise,Exenatide Microspheres,2004.0,2748862.89,409.0
+2022,DC,Bydureon Bcise,Exenatide Microspheres,418.0,505637.04,107.0
+2022,DE,Bydureon Bcise,Exenatide Microspheres,730.0,1045407.42,171.0
+2022,FL,Bydureon Bcise,Exenatide Microspheres,17896.0,23128341.68,3870.0
+2022,GA,Bydureon Bcise,Exenatide Microspheres,7153.0,9730039.21,1541.0
+2022,HI,Bydureon Bcise,Exenatide Microspheres,665.0,984239.51,163.0
+2022,IA,Bydureon Bcise,Exenatide Microspheres,5033.0,5610934.72,829.0
+2022,ID,Bydureon Bcise,Exenatide Microspheres,2164.0,2439113.36,383.0
+2022,IL,Bydureon Bcise,Exenatide Microspheres,10152.0,13219456.8,2016.0
+2022,IN,Bydureon Bcise,Exenatide Microspheres,7781.0,10613319.28,1638.0
+2022,KS,Bydureon Bcise,Exenatide Microspheres,2590.0,2977064.67,414.0
+2022,KY,Bydureon Bcise,Exenatide Microspheres,6466.0,8077764.19,1256.0
+2022,LA,Bydureon Bcise,Exenatide Microspheres,4043.0,4524169.18,736.0
+2022,MA,Bydureon Bcise,Exenatide Microspheres,2723.0,3437805.55,594.0
+2022,MD,Bydureon Bcise,Exenatide Microspheres,2172.0,3051448.02,463.0
+2022,ME,Bydureon Bcise,Exenatide Microspheres,984.0,1363326.08,205.0
+2022,MI,Bydureon Bcise,Exenatide Microspheres,11741.0,15516663.74,2477.0
+2022,MN,Bydureon Bcise,Exenatide Microspheres,5173.0,5945565.16,1004.0
+2022,MO,Bydureon Bcise,Exenatide Microspheres,6882.0,7915283.99,1200.0
+2022,MS,Bydureon Bcise,Exenatide Microspheres,3342.0,3700118.18,571.0
+2022,MT,Bydureon Bcise,Exenatide Microspheres,1484.0,1627347.46,251.0
+2022,NC,Bydureon Bcise,Exenatide Microspheres,10256.0,12228491.76,1933.0
+2022,ND,Bydureon Bcise,Exenatide Microspheres,963.0,1081925.21,168.0
+2022,NE,Bydureon Bcise,Exenatide Microspheres,2041.0,2265332.08,355.0
+2022,NH,Bydureon Bcise,Exenatide Microspheres,1014.0,1232406.57,202.0
+2022,NJ,Bydureon Bcise,Exenatide Microspheres,10387.0,13366979.84,2142.0
+2022,NM,Bydureon Bcise,Exenatide Microspheres,1830.0,2167391.63,367.0
+2022,NV,Bydureon Bcise,Exenatide Microspheres,1641.0,2327032.77,378.0
+2022,NY,Bydureon Bcise,Exenatide Microspheres,15498.0,19828773.6,3002.0
+2022,OH,Bydureon Bcise,Exenatide Microspheres,13198.0,17608416.8,2609.0
+2022,OK,Bydureon Bcise,Exenatide Microspheres,3485.0,3933916.06,630.0
+2022,OR,Bydureon Bcise,Exenatide Microspheres,3523.0,4201774.71,667.0
+2022,PA,Bydureon Bcise,Exenatide Microspheres,6096.0,7797315.48,1179.0
+2022,RI,Bydureon Bcise,Exenatide Microspheres,336.0,431723.71,71.0
+2022,SC,Bydureon Bcise,Exenatide Microspheres,4573.0,6129215.06,972.0
+2022,SD,Bydureon Bcise,Exenatide Microspheres,1110.0,1247300.67,185.0
+2022,TN,Bydureon Bcise,Exenatide Microspheres,10087.0,12523479.9,2012.0
+2022,TX,Bydureon Bcise,Exenatide Microspheres,30115.0,44853619.54,7169.0
+2022,US,Bydureon Bcise,Exenatide Microspheres,276996.0,354897187.42,54535.0
+2022,UT,Bydureon Bcise,Exenatide Microspheres,1906.0,2263791.65,387.0
+2022,VA,Bydureon Bcise,Exenatide Microspheres,4749.0,6187194.41,975.0
+2022,VT,Bydureon Bcise,Exenatide Microspheres,292.0,373608.72,61.0
+2022,WA,Bydureon Bcise,Exenatide Microspheres,5887.0,7109280.31,1138.0
+2022,WI,Bydureon Bcise,Exenatide Microspheres,5342.0,6445491.36,995.0
+2022,WV,Bydureon Bcise,Exenatide Microspheres,1290.0,1621056.32,264.0
+2022,WY,Bydureon Bcise,Exenatide Microspheres,414.0,415851.68,64.0
+2022,AK,Byetta,Exenatide,30.0,49570.1,11.0
+2022,AL,Byetta,Exenatide,282.0,380266.44,59.0
+2022,AR,Byetta,Exenatide,126.0,164020.49,28.0
+2022,AZ,Byetta,Exenatide,351.0,492223.69,98.0
+2022,CA,Byetta,Exenatide,1388.0,1906606.06,329.0
+2022,CO,Byetta,Exenatide,489.0,691726.49,118.0
+2022,CT,Byetta,Exenatide,175.0,312596.8,46.0
+2022,DC,Byetta,Exenatide,33.0,51492.1,
+2022,DE,Byetta,Exenatide,83.0,155104.52,21.0
+2022,FL,Byetta,Exenatide,1337.0,1726455.69,314.0
+2022,GA,Byetta,Exenatide,516.0,697902.93,111.0
+2022,HI,Byetta,Exenatide,53.0,80054.18,11.0
+2022,IA,Byetta,Exenatide,283.0,333345.07,60.0
+2022,ID,Byetta,Exenatide,207.0,263151.72,43.0
+2022,IL,Byetta,Exenatide,688.0,902355.15,159.0
+2022,IN,Byetta,Exenatide,445.0,694504.81,121.0
+2022,KS,Byetta,Exenatide,150.0,180318.98,35.0
+2022,KY,Byetta,Exenatide,310.0,416477.44,72.0
+2022,LA,Byetta,Exenatide,268.0,323947.43,56.0
+2022,MA,Byetta,Exenatide,376.0,587277.12,103.0
+2022,MD,Byetta,Exenatide,207.0,324372.24,55.0
+2022,ME,Byetta,Exenatide,124.0,195068.62,31.0
+2022,MI,Byetta,Exenatide,968.0,1436199.57,256.0
+2022,MN,Byetta,Exenatide,360.0,482423.32,91.0
+2022,MO,Byetta,Exenatide,594.0,743763.87,130.0
+2022,MS,Byetta,Exenatide,176.0,205442.26,39.0
+2022,MT,Byetta,Exenatide,45.0,67604.95,11.0
+2022,NC,Byetta,Exenatide,464.0,682318.86,121.0
+2022,ND,Byetta,Exenatide,24.0,36994.32,
+2022,NE,Byetta,Exenatide,81.0,103726.63,18.0
+2022,NH,Byetta,Exenatide,104.0,183531.79,28.0
+2022,NJ,Byetta,Exenatide,540.0,878366.26,139.0
+2022,NM,Byetta,Exenatide,129.0,216225.48,40.0
+2022,NV,Byetta,Exenatide,90.0,149656.82,26.0
+2022,NY,Byetta,Exenatide,1277.0,1852253.63,302.0
+2022,OH,Byetta,Exenatide,1506.0,2224316.94,369.0
+2022,OK,Byetta,Exenatide,207.0,246429.81,41.0
+2022,OR,Byetta,Exenatide,283.0,429217.1,86.0
+2022,PA,Byetta,Exenatide,678.0,965763.88,175.0
+2022,RI,Byetta,Exenatide,60.0,82845.07,11.0
+2022,SC,Byetta,Exenatide,438.0,581282.42,100.0
+2022,SD,Byetta,Exenatide,17.0,15949.68,
+2022,TN,Byetta,Exenatide,608.0,789871.07,149.0
+2022,TX,Byetta,Exenatide,1301.0,1857634.43,331.0
+2022,US,Byetta,Exenatide,19590.0,27500961.16,4685.0
+2022,UT,Byetta,Exenatide,139.0,203372.05,35.0
+2022,VA,Byetta,Exenatide,329.0,442805.36,82.0
+2022,VT,Byetta,Exenatide,83.0,121755.79,21.0
+2022,WA,Byetta,Exenatide,613.0,822353.69,160.0
+2022,WI,Byetta,Exenatide,393.0,555944.9,100.0
+2022,WV,Byetta,Exenatide,91.0,124618.12,25.0
+2022,WY,Byetta,Exenatide,21.0,21479.2,
+2022,AK,Mounjaro,Tirzepatide,232.0,295579.33,97.0
+2022,AL,Mounjaro,Tirzepatide,6199.0,6999122.24,2864.0
+2022,AR,Mounjaro,Tirzepatide,2238.0,2479012.51,1019.0
+2022,AZ,Mounjaro,Tirzepatide,1343.0,1674264.96,659.0
+2022,CA,Mounjaro,Tirzepatide,7306.0,8682424.23,3213.0
+2022,CO,Mounjaro,Tirzepatide,1253.0,1499227.6,593.0
+2022,CT,Mounjaro,Tirzepatide,1330.0,1606829.51,583.0
+2022,DC,Mounjaro,Tirzepatide,100.0,118169.87,48.0
+2022,DE,Mounjaro,Tirzepatide,181.0,229324.22,90.0
+2022,FL,Mounjaro,Tirzepatide,7859.0,9666620.2,3799.0
+2022,GA,Mounjaro,Tirzepatide,6102.0,7188042.97,2917.0
+2022,HI,Mounjaro,Tirzepatide,175.0,234192.72,81.0
+2022,IA,Mounjaro,Tirzepatide,809.0,911268.91,337.0
+2022,ID,Mounjaro,Tirzepatide,564.0,642283.6,255.0
+2022,IL,Mounjaro,Tirzepatide,2511.0,3127830.11,1156.0
+2022,IN,Mounjaro,Tirzepatide,4715.0,5645978.16,2037.0
+2022,KS,Mounjaro,Tirzepatide,1506.0,1677655.32,617.0
+2022,KY,Mounjaro,Tirzepatide,4048.0,4654098.78,1687.0
+2022,LA,Mounjaro,Tirzepatide,5688.0,6561402.31,2533.0
+2022,MA,Mounjaro,Tirzepatide,1846.0,2241341.79,760.0
+2022,MD,Mounjaro,Tirzepatide,1093.0,1421216.94,496.0
+2022,ME,Mounjaro,Tirzepatide,377.0,468176.12,148.0
+2022,MI,Mounjaro,Tirzepatide,3192.0,3670395.89,1448.0
+2022,MN,Mounjaro,Tirzepatide,753.0,870865.44,323.0
+2022,MO,Mounjaro,Tirzepatide,3207.0,3652460.91,1470.0
+2022,MS,Mounjaro,Tirzepatide,1818.0,2152956.83,843.0
+2022,MT,Mounjaro,Tirzepatide,185.0,236187.92,78.0
+2022,NC,Mounjaro,Tirzepatide,4389.0,5138227.31,1964.0
+2022,ND,Mounjaro,Tirzepatide,170.0,188299.84,76.0
+2022,NE,Mounjaro,Tirzepatide,660.0,750018.59,306.0
+2022,NH,Mounjaro,Tirzepatide,458.0,530707.79,176.0
+2022,NJ,Mounjaro,Tirzepatide,2418.0,2874981.9,1033.0
+2022,NM,Mounjaro,Tirzepatide,320.0,373513.02,147.0
+2022,NV,Mounjaro,Tirzepatide,1040.0,1299047.06,502.0
+2022,NY,Mounjaro,Tirzepatide,6646.0,8242264.49,2748.0
+2022,OH,Mounjaro,Tirzepatide,3079.0,3623558.23,1420.0
+2022,OK,Mounjaro,Tirzepatide,3100.0,3581416.99,1416.0
+2022,OR,Mounjaro,Tirzepatide,497.0,605505.27,221.0
+2022,PA,Mounjaro,Tirzepatide,3635.0,4278341.11,1617.0
+2022,RI,Mounjaro,Tirzepatide,125.0,148424.98,64.0
+2022,SC,Mounjaro,Tirzepatide,2775.0,3283522.6,1327.0
+2022,SD,Mounjaro,Tirzepatide,256.0,313924.69,102.0
+2022,TN,Mounjaro,Tirzepatide,5400.0,6578432.37,2411.0
+2022,TX,Mounjaro,Tirzepatide,13197.0,15960090.2,6197.0
+2022,US,Mounjaro,Tirzepatide,121050.0,143983402.91,54187.0
+2022,UT,Mounjaro,Tirzepatide,781.0,933610.78,366.0
+2022,VA,Mounjaro,Tirzepatide,1754.0,2158492.57,802.0
+2022,VT,Mounjaro,Tirzepatide,69.0,107754.28,30.0
+2022,WA,Mounjaro,Tirzepatide,1052.0,1292841.19,463.0
+2022,WI,Mounjaro,Tirzepatide,1120.0,1297979.05,478.0
+2022,WV,Mounjaro,Tirzepatide,1137.0,1422687.66,551.0
+2022,WY,Mounjaro,Tirzepatide,136.0,149747.33,58.0
+2022,AK,Ozempic,Semaglutide,7303.0,10392593.91,1847.0
+2022,AL,Ozempic,Semaglutide,94968.0,123286760.39,21346.0
+2022,AR,Ozempic,Semaglutide,35963.0,42507143.98,8203.0
+2022,AZ,Ozempic,Semaglutide,47380.0,65988328.8,12432.0
+2022,CA,Ozempic,Semaglutide,259342.0,333692454.08,60088.0
+2022,CO,Ozempic,Semaglutide,23529.0,32948556.9,6005.0
+2022,CT,Ozempic,Semaglutide,47702.0,70779590.46,11352.0
+2022,DC,Ozempic,Semaglutide,4515.0,6408486.23,1216.0
+2022,DE,Ozempic,Semaglutide,11857.0,19226760.92,3054.0
+2022,FL,Ozempic,Semaglutide,219489.0,313086269.61,56473.0
+2022,GA,Ozempic,Semaglutide,119011.0,167668363.21,28403.0
+2022,HI,Ozempic,Semaglutide,13275.0,22297362.06,3370.0
+2022,IA,Ozempic,Semaglutide,51054.0,62867019.82,9923.0
+2022,ID,Ozempic,Semaglutide,19732.0,23795723.0,4490.0
+2022,IL,Ozempic,Semaglutide,108597.0,156493407.8,26582.0
+2022,IN,Ozempic,Semaglutide,86684.0,121062212.44,20441.0
+2022,KS,Ozempic,Semaglutide,37918.0,47168157.37,8069.0
+2022,KY,Ozempic,Semaglutide,68392.0,88959867.83,16522.0
+2022,LA,Ozempic,Semaglutide,66223.0,82195547.72,15580.0
+2022,MA,Ozempic,Semaglutide,59123.0,79361556.52,12864.0
+2022,MD,Ozempic,Semaglutide,44673.0,69567483.85,11561.0
+2022,ME,Ozempic,Semaglutide,9298.0,13090330.69,2437.0
+2022,MI,Ozempic,Semaglutide,94514.0,127040024.06,22965.0
+2022,MN,Ozempic,Semaglutide,53497.0,70896695.13,11307.0
+2022,MO,Ozempic,Semaglutide,86299.0,110853395.6,19423.0
+2022,MS,Ozempic,Semaglutide,52830.0,68898474.83,12038.0
+2022,MT,Ozempic,Semaglutide,9841.0,12957876.82,2185.0
+2022,NC,Ozempic,Semaglutide,182934.0,240780911.69,40155.0
+2022,ND,Ozempic,Semaglutide,12554.0,15568383.14,2373.0
+2022,NE,Ozempic,Semaglutide,18005.0,21631836.34,3664.0
+2022,NH,Ozempic,Semaglutide,11034.0,15140506.5,2680.0
+2022,NJ,Ozempic,Semaglutide,79715.0,116349293.76,19008.0
+2022,NM,Ozempic,Semaglutide,13587.0,16890420.24,3157.0
+2022,NV,Ozempic,Semaglutide,21819.0,31369610.61,5709.0
+2022,NY,Ozempic,Semaglutide,257756.0,360339773.24,56830.0
+2022,OH,Ozempic,Semaglutide,97451.0,129748621.13,23223.0
+2022,OK,Ozempic,Semaglutide,56342.0,66325618.1,12296.0
+2022,OR,Ozempic,Semaglutide,28632.0,38050824.57,6859.0
+2022,PA,Ozempic,Semaglutide,171274.0,219817243.29,36359.0
+2022,RI,Ozempic,Semaglutide,8011.0,9567028.25,1904.0
+2022,SC,Ozempic,Semaglutide,71225.0,96609108.68,17170.0
+2022,SD,Ozempic,Semaglutide,11962.0,14822947.2,2486.0
+2022,TN,Ozempic,Semaglutide,103726.0,141380210.17,25860.0
+2022,TX,Ozempic,Semaglutide,303628.0,440258878.06,78081.0
+2022,US,Ozempic,Semaglutide,3410067.0,4627113505.4,780031.0
+2022,UT,Ozempic,Semaglutide,10427.0,13389971.38,2638.0
+2022,VA,Ozempic,Semaglutide,60563.0,84856520.01,15040.0
+2022,VT,Ozempic,Semaglutide,7389.0,10235802.08,1646.0
+2022,WA,Ozempic,Semaglutide,50374.0,68991215.44,11650.0
+2022,WI,Ozempic,Semaglutide,50953.0,67924960.55,11083.0
+2022,WV,Ozempic,Semaglutide,35790.0,50143632.7,8724.0
+2022,WY,Ozempic,Semaglutide,4535.0,5345442.28,931.0
+2022,AK,Rybelsus,Semaglutide,1085.0,1735391.94,322.0
+2022,AL,Rybelsus,Semaglutide,18199.0,24608044.78,4754.0
+2022,AR,Rybelsus,Semaglutide,4645.0,6116234.83,1190.0
+2022,AZ,Rybelsus,Semaglutide,8221.0,12989425.99,2622.0
+2022,CA,Rybelsus,Semaglutide,89822.0,125307548.39,24282.0
+2022,CO,Rybelsus,Semaglutide,3983.0,5978214.04,1169.0
+2022,CT,Rybelsus,Semaglutide,7396.0,11124919.57,2021.0
+2022,DC,Rybelsus,Semaglutide,744.0,1095082.47,225.0
+2022,DE,Rybelsus,Semaglutide,2037.0,3413749.85,613.0
+2022,FL,Rybelsus,Semaglutide,43878.0,65393204.0,13256.0
+2022,GA,Rybelsus,Semaglutide,25920.0,39005750.87,7286.0
+2022,HI,Rybelsus,Semaglutide,4171.0,6892897.22,1184.0
+2022,IA,Rybelsus,Semaglutide,5807.0,7582845.99,1432.0
+2022,ID,Rybelsus,Semaglutide,2526.0,3292446.16,696.0
+2022,IL,Rybelsus,Semaglutide,24123.0,35064155.36,6666.0
+2022,IN,Rybelsus,Semaglutide,14131.0,19851574.39,3915.0
+2022,KS,Rybelsus,Semaglutide,5853.0,7406438.98,1407.0
+2022,KY,Rybelsus,Semaglutide,11846.0,16269489.43,3165.0
+2022,LA,Rybelsus,Semaglutide,11094.0,14376831.04,2876.0
+2022,MA,Rybelsus,Semaglutide,10077.0,13518504.09,2637.0
+2022,MD,Rybelsus,Semaglutide,8480.0,13706668.52,2587.0
+2022,ME,Rybelsus,Semaglutide,2971.0,4685319.61,885.0
+2022,MI,Rybelsus,Semaglutide,17004.0,24688829.54,4878.0
+2022,MN,Rybelsus,Semaglutide,9441.0,13249393.63,2453.0
+2022,MO,Rybelsus,Semaglutide,13582.0,17663528.98,3562.0
+2022,MS,Rybelsus,Semaglutide,8927.0,12182801.67,2256.0
+2022,MT,Rybelsus,Semaglutide,1499.0,1947970.36,368.0
+2022,NC,Rybelsus,Semaglutide,35205.0,47742951.64,9200.0
+2022,ND,Rybelsus,Semaglutide,1734.0,2206123.09,391.0
+2022,NE,Rybelsus,Semaglutide,3720.0,4605330.67,825.0
+2022,NH,Rybelsus,Semaglutide,2095.0,3010350.14,618.0
+2022,NJ,Rybelsus,Semaglutide,19119.0,29127852.32,5236.0
+2022,NM,Rybelsus,Semaglutide,2919.0,4338772.81,938.0
+2022,NV,Rybelsus,Semaglutide,4860.0,7705845.32,1585.0
+2022,NY,Rybelsus,Semaglutide,67314.0,95653708.0,16602.0
+2022,OH,Rybelsus,Semaglutide,18777.0,25428151.87,5222.0
+2022,OK,Rybelsus,Semaglutide,5968.0,8064228.13,1601.0
+2022,OR,Rybelsus,Semaglutide,4525.0,6584561.5,1323.0
+2022,PA,Rybelsus,Semaglutide,31483.0,40210726.83,7809.0
+2022,RI,Rybelsus,Semaglutide,2114.0,2629623.61,580.0
+2022,SC,Rybelsus,Semaglutide,12603.0,18197908.16,3580.0
+2022,SD,Rybelsus,Semaglutide,1594.0,2026714.21,390.0
+2022,TN,Rybelsus,Semaglutide,17051.0,23720827.52,4799.0
+2022,TX,Rybelsus,Semaglutide,57606.0,87545912.35,17554.0
+2022,US,Rybelsus,Semaglutide,686142.0,974639034.55,184563.0
+2022,UT,Rybelsus,Semaglutide,2238.0,3003896.04,615.0
+2022,VA,Rybelsus,Semaglutide,11226.0,16149813.25,3231.0
+2022,VT,Rybelsus,Semaglutide,1558.0,2266305.39,422.0
+2022,WA,Rybelsus,Semaglutide,9308.0,13370100.24,2593.0
+2022,WI,Rybelsus,Semaglutide,8098.0,11391576.58,2135.0
+2022,WV,Rybelsus,Semaglutide,5095.0,7444222.29,1420.0
+2022,WY,Rybelsus,Semaglutide,805.0,1093209.4,209.0
+2022,AK,Trulicity,Dulaglutide,5292.0,8108586.86,1156.0
+2022,AL,Trulicity,Dulaglutide,96017.0,125222392.2,18221.0
+2022,AR,Trulicity,Dulaglutide,36323.0,46234947.06,6680.0
+2022,AZ,Trulicity,Dulaglutide,74513.0,109489990.33,16195.0
+2022,CA,Trulicity,Dulaglutide,390187.0,509972377.53,69995.0
+2022,CO,Trulicity,Dulaglutide,51441.0,72756148.91,10244.0
+2022,CT,Trulicity,Dulaglutide,49146.0,71157871.85,9644.0
+2022,DC,Trulicity,Dulaglutide,9717.0,13458410.42,1950.0
+2022,DE,Trulicity,Dulaglutide,15445.0,26077421.69,3469.0
+2022,FL,Trulicity,Dulaglutide,251274.0,350061351.4,52494.0
+2022,GA,Trulicity,Dulaglutide,133262.0,189968577.14,25931.0
+2022,HI,Trulicity,Dulaglutide,12730.0,19703296.33,2708.0
+2022,IA,Trulicity,Dulaglutide,38438.0,46536927.23,6525.0
+2022,ID,Trulicity,Dulaglutide,23511.0,31000872.28,4406.0
+2022,IL,Trulicity,Dulaglutide,129099.0,177837057.23,25203.0
+2022,IN,Trulicity,Dulaglutide,116274.0,159685762.33,21963.0
+2022,KS,Trulicity,Dulaglutide,38627.0,48439520.94,6761.0
+2022,KY,Trulicity,Dulaglutide,78426.0,105304642.49,14854.0
+2022,LA,Trulicity,Dulaglutide,107296.0,134281605.27,19655.0
+2022,MA,Trulicity,Dulaglutide,192601.0,246786941.17,32639.0
+2022,MD,Trulicity,Dulaglutide,67560.0,104475640.01,14031.0
+2022,ME,Trulicity,Dulaglutide,26415.0,39552863.45,5255.0
+2022,MI,Trulicity,Dulaglutide,194523.0,266371055.38,39277.0
+2022,MN,Trulicity,Dulaglutide,58123.0,82544321.51,11032.0
+2022,MO,Trulicity,Dulaglutide,91190.0,117394142.55,17193.0
+2022,MS,Trulicity,Dulaglutide,40224.0,52120533.81,7547.0
+2022,MT,Trulicity,Dulaglutide,11298.0,14500819.65,2061.0
+2022,NC,Trulicity,Dulaglutide,161567.0,207416821.39,29663.0
+2022,ND,Trulicity,Dulaglutide,8238.0,9888607.57,1348.0
+2022,NE,Trulicity,Dulaglutide,29099.0,35099146.12,4879.0
+2022,NH,Trulicity,Dulaglutide,20246.0,27846197.42,3985.0
+2022,NJ,Trulicity,Dulaglutide,96877.0,144283030.55,18896.0
+2022,NM,Trulicity,Dulaglutide,31815.0,42867891.27,6002.0
+2022,NV,Trulicity,Dulaglutide,29534.0,43660353.45,6327.0
+2022,NY,Trulicity,Dulaglutide,364676.0,499141051.56,63792.0
+2022,OH,Trulicity,Dulaglutide,221318.0,290291290.54,40875.0
+2022,OK,Trulicity,Dulaglutide,59336.0,79273756.06,11490.0
+2022,OR,Trulicity,Dulaglutide,44524.0,59522179.24,8434.0
+2022,PA,Trulicity,Dulaglutide,277902.0,339920972.19,46426.0
+2022,RI,Trulicity,Dulaglutide,16834.0,18628964.33,2885.0
+2022,SC,Trulicity,Dulaglutide,85000.0,116869090.5,16687.0
+2022,SD,Trulicity,Dulaglutide,8105.0,10526962.14,1484.0
+2022,TN,Trulicity,Dulaglutide,111197.0,151991729.55,21885.0
+2022,TX,Trulicity,Dulaglutide,321098.0,478001715.11,67689.0
+2022,US,Trulicity,Dulaglutide,4609369.0,6223345591.8,839891.0
+2022,UT,Trulicity,Dulaglutide,29457.0,38696387.05,5639.0
+2022,VA,Trulicity,Dulaglutide,102792.0,131478340.85,19342.0
+2022,VT,Trulicity,Dulaglutide,9872.0,13859388.45,1889.0
+2022,WA,Trulicity,Dulaglutide,57032.0,78568032.28,11028.0
+2022,WI,Trulicity,Dulaglutide,100780.0,133793529.13,18158.0
+2022,WV,Trulicity,Dulaglutide,39623.0,56319133.16,7641.0
+2022,WY,Trulicity,Dulaglutide,5104.0,6402658.85,917.0
+2022,AK,Victoza,Liraglutide,2319.0,4147445.9699999997,676.0
+2022,AL,Victoza,Liraglutide,16998.0,24470184.96,4122.0
+2022,AR,Victoza,Liraglutide,12940.0,17005970.91,3002.0
+2022,AZ,Victoza,Liraglutide,20319.0,31632951.95,5580.0
+2022,CA,Victoza,Liraglutide,83164.0,115781585.52000001,21985.0
+2022,CO,Victoza,Liraglutide,11907.0,18305918.32,3418.0
+2022,CT,Victoza,Liraglutide,12892.0,21355759.439999998,3270.0
+2022,DC,Victoza,Liraglutide,1244.0,1900086.3699999999,350.0
+2022,DE,Victoza,Liraglutide,2752.0,5218486.43,781.0
+2022,FL,Victoza,Liraglutide,40381.0,65500013.84,11047.0
+2022,GA,Victoza,Liraglutide,24794.0,37607928.33,6202.0
+2022,HI,Victoza,Liraglutide,4207.0,6903020.33,1110.0
+2022,IA,Victoza,Liraglutide,14414.0,19775965.62,3056.0
+2022,ID,Victoza,Liraglutide,6292.0,8260049.12,1476.0
+2022,IL,Victoza,Liraglutide,41069.0,63668319.51,10583.0
+2022,IN,Victoza,Liraglutide,26863.0,43336688.71,6490.0
+2022,KS,Victoza,Liraglutide,13000.0,18800464.5,2918.0
+2022,KY,Victoza,Liraglutide,16556.0,24482053.36,4092.0
+2022,LA,Victoza,Liraglutide,18949.0,26332822.380000003,4571.0
+2022,MA,Victoza,Liraglutide,15307.0,23953521.119999997,3963.0
+2022,MD,Victoza,Liraglutide,11039.0,18779350.51,2981.0
+2022,ME,Victoza,Liraglutide,5945.0,9533506.24,1536.0
+2022,MI,Victoza,Liraglutide,39066.0,60536591.97,10092.0
+2022,MN,Victoza,Liraglutide,29568.0,43477490.32,6900.0
+2022,MO,Victoza,Liraglutide,29252.0,40219553.58,6663.0
+2022,MS,Victoza,Liraglutide,13421.0,18999256.91,3305.0
+2022,MT,Victoza,Liraglutide,5250.0,7630851.8,1283.0
+2022,NC,Victoza,Liraglutide,48955.0,71602324.12,11668.0
+2022,ND,Victoza,Liraglutide,5417.0,7495907.039999999,1091.0
+2022,NE,Victoza,Liraglutide,6168.0,8365964.28,1296.0
+2022,NH,Victoza,Liraglutide,5083.0,7858340.41,1278.0
+2022,NJ,Victoza,Liraglutide,22882.0,36679416.42,5470.0
+2022,NM,Victoza,Liraglutide,6644.0,9260895.91,1724.0
+2022,NV,Victoza,Liraglutide,5567.0,9304002.69,1572.0
+2022,NY,Victoza,Liraglutide,64247.0,100382326.58,14767.0
+2022,OH,Victoza,Liraglutide,51276.0,74506015.91,11848.0
+2022,OK,Victoza,Liraglutide,13623.0,19515382.169999998,3354.0
+2022,OR,Victoza,Liraglutide,14389.0,21248099.28,3653.0
+2022,PA,Victoza,Liraglutide,52048.0,74273409.97,11209.0
+2022,RI,Victoza,Liraglutide,2702.0,3629434.2,617.0
+2022,SC,Victoza,Liraglutide,18592.0,29143401.07,4728.0
+2022,SD,Victoza,Liraglutide,2893.0,4114967.73,652.0
+2022,TN,Victoza,Liraglutide,21802.0,34075342.33,5640.0
+2022,TX,Victoza,Liraglutide,75591.0,125310731.55000001,20603.0
+2022,US,Victoza,Liraglutide,1032125.0,1557428292.34,249895.0
+2022,UT,Victoza,Liraglutide,5622.0,8457997.55,1397.0
+2022,VA,Victoza,Liraglutide,24021.0,37663164.04,6155.0
+2022,VT,Victoza,Liraglutide,3227.0,5361177.59,829.0
+2022,WA,Victoza,Liraglutide,30685.0,45024354.599999994,8072.0
+2022,WI,Victoza,Liraglutide,19847.0,29684618.5,4873.0
+2022,WV,Victoza,Liraglutide,7653.0,12554637.77,2011.0
+2022,WY,Victoza,Liraglutide,1896.0,2617969.05,438.0
+2023,CA,Bydureon,Exenatide Microspheres,16.0,12770.94,
+2023,US,Bydureon,Exenatide Microspheres,64.0,60841.05,45.0
+2023,AK,Bydureon Bcise,Exenatide Microspheres,242.0,350764.95,56.0
+2023,AL,Bydureon Bcise,Exenatide Microspheres,3524.0,4448399.13,755.0
+2023,AR,Bydureon Bcise,Exenatide Microspheres,2302.0,2526911.68,407.0
+2023,AZ,Bydureon Bcise,Exenatide Microspheres,3772.0,5614965.44,952.0
+2023,CA,Bydureon Bcise,Exenatide Microspheres,15208.0,19879111.95,3248.0
+2023,CO,Bydureon Bcise,Exenatide Microspheres,2416.0,3362938.27,542.0
+2023,CT,Bydureon Bcise,Exenatide Microspheres,1814.0,2589975.41,461.0
+2023,DC,Bydureon Bcise,Exenatide Microspheres,234.0,316589.92,58.0
+2023,DE,Bydureon Bcise,Exenatide Microspheres,618.0,891462.63,160.0
+2023,FL,Bydureon Bcise,Exenatide Microspheres,14102.0,18232926.57,3299.0
+2023,GA,Bydureon Bcise,Exenatide Microspheres,5259.0,7308563.48,1180.0
+2023,HI,Bydureon Bcise,Exenatide Microspheres,505.0,790545.16,127.0
+2023,IA,Bydureon Bcise,Exenatide Microspheres,3534.0,4085905.7,628.0
+2023,ID,Bydureon Bcise,Exenatide Microspheres,1647.0,1892965.17,338.0
+2023,IL,Bydureon Bcise,Exenatide Microspheres,7774.0,10559829.07,1703.0
+2023,IN,Bydureon Bcise,Exenatide Microspheres,6289.0,8853307.7,1513.0
+2023,KS,Bydureon Bcise,Exenatide Microspheres,1924.0,2280399.16,329.0
+2023,KY,Bydureon Bcise,Exenatide Microspheres,4831.0,6206064.84,1013.0
+2023,LA,Bydureon Bcise,Exenatide Microspheres,2782.0,3218333.19,561.0
+2023,MA,Bydureon Bcise,Exenatide Microspheres,2393.0,3225497.19,623.0
+2023,MD,Bydureon Bcise,Exenatide Microspheres,1613.0,2498140.96,415.0
+2023,ME,Bydureon Bcise,Exenatide Microspheres,801.0,1144901.45,169.0
+2023,MI,Bydureon Bcise,Exenatide Microspheres,8342.0,11390675.1,1857.0
+2023,MN,Bydureon Bcise,Exenatide Microspheres,5045.0,5981960.32,1068.0
+2023,MO,Bydureon Bcise,Exenatide Microspheres,5136.0,6320564.96,996.0
+2023,MS,Bydureon Bcise,Exenatide Microspheres,2260.0,2589748.67,403.0
+2023,MT,Bydureon Bcise,Exenatide Microspheres,1137.0,1333235.19,218.0
+2023,NC,Bydureon Bcise,Exenatide Microspheres,7162.0,8967614.13,1456.0
+2023,ND,Bydureon Bcise,Exenatide Microspheres,659.0,832280.61,123.0
+2023,NE,Bydureon Bcise,Exenatide Microspheres,1730.0,1907561.5,285.0
+2023,NH,Bydureon Bcise,Exenatide Microspheres,732.0,967794.06,172.0
+2023,NJ,Bydureon Bcise,Exenatide Microspheres,9437.0,12390998.38,2108.0
+2023,NM,Bydureon Bcise,Exenatide Microspheres,1381.0,1725576.15,281.0
+2023,NV,Bydureon Bcise,Exenatide Microspheres,1242.0,1802706.77,309.0
+2023,NY,Bydureon Bcise,Exenatide Microspheres,11572.0,15525558.0,2471.0
+2023,OH,Bydureon Bcise,Exenatide Microspheres,9888.0,13674253.17,2102.0
+2023,OK,Bydureon Bcise,Exenatide Microspheres,2602.0,2990112.39,502.0
+2023,OR,Bydureon Bcise,Exenatide Microspheres,2953.0,3656052.75,611.0
+2023,PA,Bydureon Bcise,Exenatide Microspheres,4753.0,6351032.05,1055.0
+2023,RI,Bydureon Bcise,Exenatide Microspheres,322.0,404614.5,70.0
+2023,SC,Bydureon Bcise,Exenatide Microspheres,3423.0,4724180.64,807.0
+2023,SD,Bydureon Bcise,Exenatide Microspheres,765.0,933383.65,144.0
+2023,TN,Bydureon Bcise,Exenatide Microspheres,7274.0,9063744.95,1523.0
+2023,TX,Bydureon Bcise,Exenatide Microspheres,24563.0,39239531.98,6256.0
+2023,US,Bydureon Bcise,Exenatide Microspheres,212648.0,283873481.3,45828.0
+2023,UT,Bydureon Bcise,Exenatide Microspheres,1378.0,1709202.91,302.0
+2023,VA,Bydureon Bcise,Exenatide Microspheres,3677.0,4916779.23,791.0
+2023,VT,Bydureon Bcise,Exenatide Microspheres,216.0,300915.95,49.0
+2023,WA,Bydureon Bcise,Exenatide Microspheres,4990.0,6255200.31,1020.0
+2023,WI,Bydureon Bcise,Exenatide Microspheres,4080.0,5065135.54,835.0
+2023,WV,Bydureon Bcise,Exenatide Microspheres,879.0,1120143.18,198.0
+2023,WY,Bydureon Bcise,Exenatide Microspheres,373.0,409141.07,70.0
+2023,AK,Byetta,Exenatide,21.0,39800.16,
+2023,AL,Byetta,Exenatide,142.0,235542.2,37.0
+2023,AR,Byetta,Exenatide,110.0,156162.55,26.0
+2023,AZ,Byetta,Exenatide,343.0,423668.85,85.0
+2023,CA,Byetta,Exenatide,1014.0,1416959.62,242.0
+2023,CO,Byetta,Exenatide,334.0,518531.42,91.0
+2023,CT,Byetta,Exenatide,111.0,202627.03,34.0
+2023,DC,Byetta,Exenatide,21.0,32195.81,
+2023,DE,Byetta,Exenatide,51.0,92462.88,17.0
+2023,FL,Byetta,Exenatide,899.0,1259738.58,210.0
+2023,GA,Byetta,Exenatide,385.0,551047.74,86.0
+2023,HI,Byetta,Exenatide,35.0,60307.67,
+2023,IA,Byetta,Exenatide,140.0,183561.85,33.0
+2023,ID,Byetta,Exenatide,136.0,171234.63,32.0
+2023,IL,Byetta,Exenatide,474.0,688435.05,115.0
+2023,IN,Byetta,Exenatide,369.0,567526.4,92.0
+2023,KS,Byetta,Exenatide,113.0,141862.35,25.0
+2023,KY,Byetta,Exenatide,216.0,343354.94,52.0
+2023,LA,Byetta,Exenatide,168.0,196533.14,41.0
+2023,MA,Byetta,Exenatide,302.0,483253.66,80.0
+2023,MD,Byetta,Exenatide,152.0,253914.97,38.0
+2023,ME,Byetta,Exenatide,96.0,142292.71,21.0
+2023,MI,Byetta,Exenatide,679.0,1094139.24,187.0
+2023,MN,Byetta,Exenatide,299.0,434452.83,65.0
+2023,MO,Byetta,Exenatide,446.0,592961.89,104.0
+2023,MS,Byetta,Exenatide,128.0,145681.66,25.0
+2023,MT,Byetta,Exenatide,33.0,46983.96,
+2023,NC,Byetta,Exenatide,411.0,600047.66,93.0
+2023,ND,Byetta,Exenatide,13.0,28459.68,
+2023,NE,Byetta,Exenatide,69.0,90058.75,13.0
+2023,NH,Byetta,Exenatide,72.0,135528.67,21.0
+2023,NJ,Byetta,Exenatide,430.0,716006.21,106.0
+2023,NM,Byetta,Exenatide,106.0,166201.82,29.0
+2023,NV,Byetta,Exenatide,62.0,109902.9,20.0
+2023,NY,Byetta,Exenatide,869.0,1309576.3,211.0
+2023,OH,Byetta,Exenatide,1114.0,1727937.27,280.0
+2023,OK,Byetta,Exenatide,104.0,131883.68,26.0
+2023,OR,Byetta,Exenatide,162.0,281000.92,42.0
+2023,PA,Byetta,Exenatide,487.0,720578.1,127.0
+2023,RI,Byetta,Exenatide,48.0,55325.47,
+2023,SC,Byetta,Exenatide,298.0,393995.85,63.0
+2023,TN,Byetta,Exenatide,445.0,547744.75,104.0
+2023,TX,Byetta,Exenatide,908.0,1353067.73,233.0
+2023,US,Byetta,Exenatide,14038.0,20638539.23,3394.0
+2023,UT,Byetta,Exenatide,84.0,153755.89,29.0
+2023,VA,Byetta,Exenatide,229.0,338930.5,55.0
+2023,VT,Byetta,Exenatide,63.0,111219.66,17.0
+2023,WA,Byetta,Exenatide,453.0,643181.08,116.0
+2023,WI,Byetta,Exenatide,278.0,402845.61,76.0
+2023,WV,Byetta,Exenatide,57.0,90868.22,20.0
+2023,WY,Byetta,Exenatide,29.0,24487.11,
+2023,AK,Mounjaro,Tirzepatide,2585.0,3616793.84,534.0
+2023,AL,Mounjaro,Tirzepatide,90131.0,112207733.63,16545.0
+2023,AR,Mounjaro,Tirzepatide,35594.0,43149292.31,6341.0
+2023,AZ,Mounjaro,Tirzepatide,25014.0,34322332.62,5739.0
+2023,CA,Mounjaro,Tirzepatide,98939.0,126633725.05,20341.0
+2023,CO,Mounjaro,Tirzepatide,19850.0,26979636.67,4255.0
+2023,CT,Mounjaro,Tirzepatide,21087.0,28803975.24,4555.0
+2023,DC,Mounjaro,Tirzepatide,1667.0,2306478.84,431.0
+2023,DE,Mounjaro,Tirzepatide,3701.0,5410459.14,954.0
+2023,FL,Mounjaro,Tirzepatide,132381.0,174262914.25,28314.0
+2023,GA,Mounjaro,Tirzepatide,93069.0,119542237.0,18207.0
+2023,HI,Mounjaro,Tirzepatide,2285.0,3618703.1,681.0
+2023,IA,Mounjaro,Tirzepatide,13492.0,16598514.22,2723.0
+2023,ID,Mounjaro,Tirzepatide,9324.0,11391550.61,1853.0
+2023,IL,Mounjaro,Tirzepatide,39417.0,53213326.85,8836.0
+2023,IN,Mounjaro,Tirzepatide,65843.0,86368494.55,13321.0
+2023,KS,Mounjaro,Tirzepatide,18889.0,23117237.29,3671.0
+2023,KY,Mounjaro,Tirzepatide,53853.0,66146146.05,10326.0
+2023,LA,Mounjaro,Tirzepatide,79006.0,98809917.8,15083.0
+2023,MA,Mounjaro,Tirzepatide,24717.0,32572475.76,5344.0
+2023,MD,Mounjaro,Tirzepatide,14864.0,21594255.26,3968.0
+2023,ME,Mounjaro,Tirzepatide,4946.0,6322129.34,1032.0
+2023,MI,Mounjaro,Tirzepatide,61176.0,77928823.88,13885.0
+2023,MN,Mounjaro,Tirzepatide,12319.0,15828391.17,2670.0
+2023,MO,Mounjaro,Tirzepatide,49149.0,61702183.45,9514.0
+2023,MS,Mounjaro,Tirzepatide,25599.0,32771361.94,5017.0
+2023,MT,Mounjaro,Tirzepatide,2692.0,3561799.11,566.0
+2023,NC,Mounjaro,Tirzepatide,66989.0,85579913.74,14205.0
+2023,ND,Mounjaro,Tirzepatide,2446.0,2855974.06,487.0
+2023,NE,Mounjaro,Tirzepatide,10055.0,12352679.78,1930.0
+2023,NH,Mounjaro,Tirzepatide,5897.0,7775785.09,1296.0
+2023,NJ,Mounjaro,Tirzepatide,38536.0,51654472.91,8560.0
+2023,NM,Mounjaro,Tirzepatide,6403.0,8458422.41,1372.0
+2023,NV,Mounjaro,Tirzepatide,14843.0,20648672.94,3361.0
+2023,NY,Mounjaro,Tirzepatide,98327.0,132826569.99,21185.0
+2023,OH,Mounjaro,Tirzepatide,60209.0,77470810.85,12656.0
+2023,OK,Mounjaro,Tirzepatide,46061.0,57679084.89,8602.0
+2023,OR,Mounjaro,Tirzepatide,7614.0,10286670.84,1735.0
+2023,PA,Mounjaro,Tirzepatide,55937.0,70552875.49,12467.0
+2023,RI,Mounjaro,Tirzepatide,2328.0,2929495.87,557.0
+2023,SC,Mounjaro,Tirzepatide,46324.0,59875245.01,9897.0
+2023,SD,Mounjaro,Tirzepatide,4118.0,5264566.07,871.0
+2023,TN,Mounjaro,Tirzepatide,63635.0,82085357.86,12699.0
+2023,TX,Mounjaro,Tirzepatide,188066.0,250130963.58,40202.0
+2023,US,Mounjaro,Tirzepatide,1820883.0,2360646240.6,370074.0
+2023,UT,Mounjaro,Tirzepatide,11652.0,14873900.04,2405.0
+2023,VA,Mounjaro,Tirzepatide,25627.0,33664760.05,5651.0
+2023,VT,Mounjaro,Tirzepatide,1248.0,1595640.03,305.0
+2023,WA,Mounjaro,Tirzepatide,17554.0,23864187.19,3860.0
+2023,WI,Mounjaro,Tirzepatide,19580.0,25383624.03,4178.0
+2023,WV,Mounjaro,Tirzepatide,18864.0,25708723.16,4074.0
+2023,WY,Mounjaro,Tirzepatide,1962.0,2393580.08,390.0
+2023,AK,Ozempic,Semaglutide,13771.0,18750601.44,2918.0
+2023,AL,Ozempic,Semaglutide,160804.0,203644472.33,34535.0
+2023,AR,Ozempic,Semaglutide,90077.0,105607544.9,18316.0
+2023,AZ,Ozempic,Semaglutide,109691.0,151691416.78,26511.0
+2023,CA,Ozempic,Semaglutide,580422.0,711244425.85,125459.0
+2023,CO,Ozempic,Semaglutide,56243.0,76124706.69,13013.0
+2023,CT,Ozempic,Semaglutide,98411.0,139928868.22,21102.0
+2023,DC,Ozempic,Semaglutide,9118.0,12809729.35,2297.0
+2023,DE,Ozempic,Semaglutide,21984.0,34999364.75,5455.0
+2023,FL,Ozempic,Semaglutide,469207.0,626730691.5,108872.0
+2023,GA,Ozempic,Semaglutide,241960.0,327425754.64,52948.0
+2023,HI,Ozempic,Semaglutide,21303.0,33524716.21,5012.0
+2023,IA,Ozempic,Semaglutide,90596.0,110807955.3,16482.0
+2023,ID,Ozempic,Semaglutide,43689.0,52100742.39,9091.0
+2023,IL,Ozempic,Semaglutide,216427.0,307665639.67,48212.0
+2023,IN,Ozempic,Semaglutide,173599.0,240548312.72,38662.0
+2023,KS,Ozempic,Semaglutide,71931.0,89220789.41,14369.0
+2023,KY,Ozempic,Semaglutide,153752.0,195198837.11,33021.0
+2023,LA,Ozempic,Semaglutide,156281.0,191176195.04,32667.0
+2023,MA,Ozempic,Semaglutide,120467.0,155817938.34,25320.0
+2023,MD,Ozempic,Semaglutide,85487.0,128468485.83,20424.0
+2023,ME,Ozempic,Semaglutide,25366.0,33668907.41,5892.0
+2023,MI,Ozempic,Semaglutide,200394.0,273198714.9,44659.0
+2023,MN,Ozempic,Semaglutide,101119.0,132642126.18,20206.0
+2023,MO,Ozempic,Semaglutide,163255.0,211695596.2,34610.0
+2023,MS,Ozempic,Semaglutide,97629.0,128160911.99,20239.0
+2023,MT,Ozempic,Semaglutide,19050.0,24349384.29,3922.0
+2023,NC,Ozempic,Semaglutide,310812.0,407435477.01,64822.0
+2023,ND,Ozempic,Semaglutide,20484.0,24949927.72,3728.0
+2023,NE,Ozempic,Semaglutide,37586.0,44051985.34,7286.0
+2023,NH,Ozempic,Semaglutide,23660.0,32229191.96,5376.0
+2023,NJ,Ozempic,Semaglutide,158695.0,226974715.8,34792.0
+2023,NM,Ozempic,Semaglutide,31079.0,38851397.16,7201.0
+2023,NV,Ozempic,Semaglutide,47694.0,68866553.29,11745.0
+2023,NY,Ozempic,Semaglutide,486075.0,677671143.26,101425.0
+2023,OH,Ozempic,Semaglutide,228000.0,302244300.31,50300.0
+2023,OK,Ozempic,Semaglutide,130523.0,152443406.36,25445.0
+2023,OR,Ozempic,Semaglutide,61497.0,80116111.12,13961.0
+2023,PA,Ozempic,Semaglutide,297863.0,387595830.56,61408.0
+2023,RI,Ozempic,Semaglutide,19076.0,21928176.67,4067.0
+2023,SC,Ozempic,Semaglutide,131880.0,175499416.53,29574.0
+2023,SD,Ozempic,Semaglutide,22762.0,27522774.72,4268.0
+2023,TN,Ozempic,Semaglutide,210446.0,277356464.24,46878.0
+2023,TX,Ozempic,Semaglutide,639066.0,891207984.79,146697.0
+2023,US,Ozempic,Semaglutide,6925667.0,9190971977.9,1463887.0
+2023,UT,Ozempic,Semaglutide,30202.0,37402283.84,7159.0
+2023,VA,Ozempic,Semaglutide,124551.0,172256125.02,28615.0
+2023,VT,Ozempic,Semaglutide,13891.0,18991053.3,2870.0
+2023,WA,Ozempic,Semaglutide,103901.0,141614767.97,23044.0
+2023,WI,Ozempic,Semaglutide,97301.0,128557042.92,20039.0
+2023,WV,Ozempic,Semaglutide,72732.0,100516336.51,15634.0
+2023,WY,Ozempic,Semaglutide,8619.0,10578899.36,1745.0
+2023,AK,Rybelsus,Semaglutide,1627.0,2832623.1,486.0
+2023,AL,Rybelsus,Semaglutide,26054.0,38800395.99,6817.0
+2023,AR,Rybelsus,Semaglutide,7008.0,9995638.41,1796.0
+2023,AZ,Rybelsus,Semaglutide,14379.0,24230699.51,4459.0
+2023,CA,Rybelsus,Semaglutide,139389.0,214095280.22,36635.0
+2023,CO,Rybelsus,Semaglutide,6872.0,11214991.38,2014.0
+2023,CT,Rybelsus,Semaglutide,11460.0,19358908.71,3154.0
+2023,DC,Rybelsus,Semaglutide,1172.0,1968565.69,338.0
+2023,DE,Rybelsus,Semaglutide,3677.0,6701413.31,1134.0
+2023,FL,Rybelsus,Semaglutide,72562.0,116902515.78,22089.0
+2023,GA,Rybelsus,Semaglutide,40368.0,64873072.84,11137.0
+2023,HI,Rybelsus,Semaglutide,6287.0,11628175.82,1831.0
+2023,IA,Rybelsus,Semaglutide,9163.0,12619995.69,2179.0
+2023,ID,Rybelsus,Semaglutide,4084.0,5761421.92,1063.0
+2023,IL,Rybelsus,Semaglutide,39559.0,63553009.96,10840.0
+2023,IN,Rybelsus,Semaglutide,22390.0,34774718.4,6217.0
+2023,KS,Rybelsus,Semaglutide,9107.0,12326397.71,2109.0
+2023,KY,Rybelsus,Semaglutide,17647.0,26528451.54,4778.0
+2023,LA,Rybelsus,Semaglutide,16514.0,22904742.49,4309.0
+2023,MA,Rybelsus,Semaglutide,15997.0,23530319.97,4131.0
+2023,MD,Rybelsus,Semaglutide,14208.0,24694149.66,4257.0
+2023,ME,Rybelsus,Semaglutide,4505.0,7673825.1,1329.0
+2023,MI,Rybelsus,Semaglutide,28898.0,45238654.83,8130.0
+2023,MN,Rybelsus,Semaglutide,14895.0,22639823.3,3743.0
+2023,MO,Rybelsus,Semaglutide,19812.0,28165431.78,5030.0
+2023,MS,Rybelsus,Semaglutide,12109.0,17997676.62,3101.0
+2023,MT,Rybelsus,Semaglutide,2284.0,3398615.28,548.0
+2023,NC,Rybelsus,Semaglutide,51752.0,76537334.26,13651.0
+2023,ND,Rybelsus,Semaglutide,2426.0,3312498.35,569.0
+2023,NE,Rybelsus,Semaglutide,5494.0,7282814.35,1187.0
+2023,NH,Rybelsus,Semaglutide,3337.0,5177708.73,961.0
+2023,NJ,Rybelsus,Semaglutide,28547.0,47430012.21,7850.0
+2023,NM,Rybelsus,Semaglutide,5436.0,8385721.68,1582.0
+2023,NV,Rybelsus,Semaglutide,8087.0,13897073.08,2597.0
+2023,NY,Rybelsus,Semaglutide,99951.0,157932158.32,24457.0
+2023,OH,Rybelsus,Semaglutide,31528.0,46626861.45,8405.0
+2023,OK,Rybelsus,Semaglutide,9487.0,13821303.44,2593.0
+2023,OR,Rybelsus,Semaglutide,7569.0,11786265.49,2125.0
+2023,PA,Rybelsus,Semaglutide,48784.0,68080941.6,11843.0
+2023,RI,Rybelsus,Semaglutide,3408.0,4404474.67,826.0
+2023,SC,Rybelsus,Semaglutide,20549.0,31439197.59,5856.0
+2023,SD,Rybelsus,Semaglutide,2119.0,2981381.2,507.0
+2023,TN,Rybelsus,Semaglutide,26930.0,40743204.17,7603.0
+2023,TX,Rybelsus,Semaglutide,90622.0,148130212.2,26948.0
+2023,US,Rybelsus,Semaglutide,1074653.0,1665314555.5,285571.0
+2023,UT,Rybelsus,Semaglutide,3998.0,5664489.41,1076.0
+2023,VA,Rybelsus,Semaglutide,19044.0,29953945.29,5479.0
+2023,VT,Rybelsus,Semaglutide,2350.0,3800865.31,607.0
+2023,WA,Rybelsus,Semaglutide,15768.0,24932909.49,4272.0
+2023,WI,Rybelsus,Semaglutide,13383.0,20668288.63,3580.0
+2023,WV,Rybelsus,Semaglutide,7863.0,12463435.31,2156.0
+2023,WY,Rybelsus,Semaglutide,1295.0,1869448.6,321.0
+2023,US,Saxenda,Liraglutide,26.0,33945.96,
+2023,AK,Trulicity,Dulaglutide,5966.0,9247834.88,1225.0
+2023,AL,Trulicity,Dulaglutide,101928.0,134115128.53,18849.0
+2023,AR,Trulicity,Dulaglutide,41848.0,53241555.86,7209.0
+2023,AZ,Trulicity,Dulaglutide,93715.0,142760984.66,19646.0
+2023,CA,Trulicity,Dulaglutide,425850.0,579880741.9,75607.0
+2023,CO,Trulicity,Dulaglutide,62727.0,92708784.51,12200.0
+2023,CT,Trulicity,Dulaglutide,56912.0,84622174.58,10670.0
+2023,DC,Trulicity,Dulaglutide,10759.0,15575927.67,2185.0
+2023,DE,Trulicity,Dulaglutide,17771.0,30398774.29,3906.0
+2023,FL,Trulicity,Dulaglutide,297335.0,414478213.92,57909.0
+2023,GA,Trulicity,Dulaglutide,145271.0,208458914.97,27402.0
+2023,HI,Trulicity,Dulaglutide,14044.0,22510753.69,2896.0
+2023,IA,Trulicity,Dulaglutide,46894.0,57471242.74,7433.0
+2023,ID,Trulicity,Dulaglutide,27846.0,37479192.89,5083.0
+2023,IL,Trulicity,Dulaglutide,168513.0,238320843.26,31715.0
+2023,IN,Trulicity,Dulaglutide,130080.0,184933217.2,24319.0
+2023,KS,Trulicity,Dulaglutide,44384.0,56316098.59,7321.0
+2023,KY,Trulicity,Dulaglutide,85506.0,118802863.93,15920.0
+2023,LA,Trulicity,Dulaglutide,114632.0,146783763.61,20045.0
+2023,MA,Trulicity,Dulaglutide,233034.0,309270912.23,38753.0
+2023,MD,Trulicity,Dulaglutide,75798.0,118263468.81,15344.0
+2023,ME,Trulicity,Dulaglutide,33201.0,50030556.83,6229.0
+2023,MI,Trulicity,Dulaglutide,246740.0,346667022.09,47342.0
+2023,MN,Trulicity,Dulaglutide,68637.0,98918419.26,12485.0
+2023,MO,Trulicity,Dulaglutide,109997.0,145971598.15,19898.0
+2023,MS,Trulicity,Dulaglutide,44619.0,58326286.13,8205.0
+2023,MT,Trulicity,Dulaglutide,13510.0,17614740.62,2338.0
+2023,NC,Trulicity,Dulaglutide,181683.0,237140891.96,32333.0
+2023,ND,Trulicity,Dulaglutide,8911.0,10799212.01,1431.0
+2023,NE,Trulicity,Dulaglutide,33364.0,40534244.45,5287.0
+2023,NH,Trulicity,Dulaglutide,22857.0,32906411.51,4516.0
+2023,NJ,Trulicity,Dulaglutide,110320.0,168781730.95,21378.0
+2023,NM,Trulicity,Dulaglutide,38478.0,54049292.93,7294.0
+2023,NV,Trulicity,Dulaglutide,32405.0,50456108.32,6814.0
+2023,NY,Trulicity,Dulaglutide,388347.0,561756818.11,67955.0
+2023,OH,Trulicity,Dulaglutide,270269.0,367928236.77,48550.0
+2023,OK,Trulicity,Dulaglutide,70753.0,93322286.56,12960.0
+2023,OR,Trulicity,Dulaglutide,52640.0,73327311.49,9813.0
+2023,PA,Trulicity,Dulaglutide,322930.0,411243484.55,52807.0
+2023,RI,Trulicity,Dulaglutide,21685.0,25353378.2,3676.0
+2023,SC,Trulicity,Dulaglutide,92051.0,128290874.0,17552.0
+2023,SD,Trulicity,Dulaglutide,9042.0,11972227.9,1586.0
+2023,TN,Trulicity,Dulaglutide,118349.0,164460810.05,22659.0
+2023,TX,Trulicity,Dulaglutide,344310.0,524043880.03,70728.0
+2023,US,Trulicity,Dulaglutide,5313751.0,7360917528.3,938286.0
+2023,UT,Trulicity,Dulaglutide,36002.0,47681139.12,6782.0
+2023,VA,Trulicity,Dulaglutide,128090.0,168208434.05,23377.0
+2023,VT,Trulicity,Dulaglutide,11626.0,16094629.19,2040.0
+2023,WA,Trulicity,Dulaglutide,67141.0,95916678.16,12905.0
+2023,WI,Trulicity,Dulaglutide,130622.0,174448044.82,22095.0
+2023,WV,Trulicity,Dulaglutide,46261.0,65196327.42,8503.0
+2023,WY,Trulicity,Dulaglutide,6057.0,7704387.44,1021.0
+2023,AK,Victoza,Liraglutide,1843.0,3316165.51,552.0
+2023,AL,Victoza,Liraglutide,12267.0,18085052.830000002,3344.0
+2023,AR,Victoza,Liraglutide,12954.0,16922319.740000002,3251.0
+2023,AZ,Victoza,Liraglutide,17613.0,28338332.22,5196.0
+2023,CA,Victoza,Liraglutide,84136.0,112956630.59,24282.0
+2023,CO,Victoza,Liraglutide,10863.0,16822424.98,3308.0
+2023,CT,Victoza,Liraglutide,9683.0,16717020.2,2572.0
+2023,DC,Victoza,Liraglutide,1102.0,1667614.5499999998,328.0
+2023,DE,Victoza,Liraglutide,2194.0,4175048.9400000004,635.0
+2023,FL,Victoza,Liraglutide,30745.0,50877383.05,8949.0
+2023,GA,Victoza,Liraglutide,21385.0,31873139.41,5646.0
+2023,HI,Victoza,Liraglutide,3773.0,5698773.7299999995,1016.0
+2023,IA,Victoza,Liraglutide,11542.0,16121062.87,2651.0
+2023,ID,Victoza,Liraglutide,5620.0,7626736.630000001,1450.0
+2023,IL,Victoza,Liraglutide,34997.0,55157189.980000004,9589.0
+2023,IN,Victoza,Liraglutide,20406.0,33668514.75,5345.0
+2023,KS,Victoza,Liraglutide,10790.0,15605348.309999999,2640.0
+2023,KY,Victoza,Liraglutide,13412.0,20483300.59,3791.0
+2023,LA,Victoza,Liraglutide,13512.0,19088495.61,3522.0
+2023,MA,Victoza,Liraglutide,12428.0,19164231.88,3459.0
+2023,MD,Victoza,Liraglutide,8579.0,14313958.61,2505.0
+2023,ME,Victoza,Liraglutide,5828.0,8991305.74,1555.0
+2023,MI,Victoza,Liraglutide,31484.0,50529952.4,8521.0
+2023,MN,Victoza,Liraglutide,27015.0,39484465.92,6530.0
+2023,MO,Victoza,Liraglutide,24309.0,34581792.47,6036.0
+2023,MS,Victoza,Liraglutide,11699.0,16868850.59,3106.0
+2023,MT,Victoza,Liraglutide,4973.0,7301933.119999999,1299.0
+2023,NC,Victoza,Liraglutide,39021.0,58681924.96,10109.0
+2023,ND,Victoza,Liraglutide,4827.0,6709289.6,1023.0
+2023,NE,Victoza,Liraglutide,4964.0,6803760.23,1081.0
+2023,NH,Victoza,Liraglutide,4391.0,7159114.14,1186.0
+2023,NJ,Victoza,Liraglutide,18399.0,29978712.14,4620.0
+2023,NM,Victoza,Liraglutide,5810.0,8534003.6,1600.0
+2023,NV,Victoza,Liraglutide,4152.0,7288805.74,1271.0
+2023,NY,Victoza,Liraglutide,48123.0,77539007.3,11812.0
+2023,OH,Victoza,Liraglutide,43276.0,65034752.45999999,10869.0
+2023,OK,Victoza,Liraglutide,10994.0,15902601.8,3055.0
+2023,OR,Victoza,Liraglutide,13129.0,19434722.92,3502.0
+2023,PA,Victoza,Liraglutide,41456.0,60984171.62,9586.0
+2023,RI,Victoza,Liraglutide,2187.0,3013867.55,547.0
+2023,SC,Victoza,Liraglutide,14897.0,23118218.55,4039.0
+2023,SD,Victoza,Liraglutide,2438.0,3612451.56,547.0
+2023,TN,Victoza,Liraglutide,17265.0,27040687.92,4911.0
+2023,TX,Victoza,Liraglutide,60416.0,102230281.28,17253.0
+2023,US,Victoza,Liraglutide,867399.0,1321411610.19,225890.0
+2023,UT,Victoza,Liraglutide,4590.0,7110313.49,1269.0
+2023,VA,Victoza,Liraglutide,20253.0,31964292.01,5441.0
+2023,VT,Victoza,Liraglutide,2867.0,4723633.71,762.0
+2023,WA,Victoza,Liraglutide,31932.0,47643909.6,9006.0
+2023,WI,Victoza,Liraglutide,17422.0,26150351.56,4460.0
+2023,WV,Victoza,Liraglutide,6763.0,10710227.15,1991.0
+2023,WY,Victoza,Liraglutide,1624.0,2277936.81,405.0
+2023,PA,Wegovy,Semaglutide,19.0,25111.68,
+2023,RI,Wegovy,Semaglutide,100.0,142373.44,28.0
+2023,US,Wegovy,Semaglutide,142.0,199773.59,47.0
+2024,AK,Bydureon Bcise,Exenatide Microspheres,181.0,245805.8,58.0
+2024,AL,Bydureon Bcise,Exenatide Microspheres,2439.0,2819027.73,514.0
+2024,AR,Bydureon Bcise,Exenatide Microspheres,1636.0,1699225.8,286.0
+2024,AZ,Bydureon Bcise,Exenatide Microspheres,3424.0,4629953.01,840.0
+2024,CA,Bydureon Bcise,Exenatide Microspheres,10695.0,12613401.68,2248.0
+2024,CO,Bydureon Bcise,Exenatide Microspheres,1965.0,2468412.63,428.0
+2024,CT,Bydureon Bcise,Exenatide Microspheres,1929.0,2342900.39,430.0
+2024,DC,Bydureon Bcise,Exenatide Microspheres,165.0,196191.81,40.0
+2024,DE,Bydureon Bcise,Exenatide Microspheres,450.0,688111.89,130.0
+2024,FL,Bydureon Bcise,Exenatide Microspheres,10935.0,12790659.64,2460.0
+2024,GA,Bydureon Bcise,Exenatide Microspheres,3632.0,4464242.2,812.0
+2024,HI,Bydureon Bcise,Exenatide Microspheres,386.0,546739.27,97.0
+2024,IA,Bydureon Bcise,Exenatide Microspheres,2894.0,3029502.18,512.0
+2024,ID,Bydureon Bcise,Exenatide Microspheres,1284.0,1423715.32,256.0
+2024,IL,Bydureon Bcise,Exenatide Microspheres,6246.0,7457815.57,1339.0
+2024,IN,Bydureon Bcise,Exenatide Microspheres,4688.0,5893596.59,1035.0
+2024,KS,Bydureon Bcise,Exenatide Microspheres,1622.0,1702754.76,276.0
+2024,KY,Bydureon Bcise,Exenatide Microspheres,4210.0,4955311.64,882.0
+2024,LA,Bydureon Bcise,Exenatide Microspheres,1815.0,1878333.16,366.0
+2024,MA,Bydureon Bcise,Exenatide Microspheres,3496.0,3899075.5,929.0
+2024,MD,Bydureon Bcise,Exenatide Microspheres,1515.0,2023711.2,391.0
+2024,ME,Bydureon Bcise,Exenatide Microspheres,794.0,929249.08,170.0
+2024,MI,Bydureon Bcise,Exenatide Microspheres,6801.0,8847064.41,1470.0
+2024,MN,Bydureon Bcise,Exenatide Microspheres,5679.0,6254183.92,1179.0
+2024,MO,Bydureon Bcise,Exenatide Microspheres,4001.0,4452202.66,752.0
+2024,MS,Bydureon Bcise,Exenatide Microspheres,1525.0,1568252.71,266.0
+2024,MT,Bydureon Bcise,Exenatide Microspheres,952.0,1018300.75,173.0
+2024,NC,Bydureon Bcise,Exenatide Microspheres,5357.0,6085055.97,1052.0
+2024,ND,Bydureon Bcise,Exenatide Microspheres,629.0,680710.66,102.0
+2024,NE,Bydureon Bcise,Exenatide Microspheres,1335.0,1345022.49,232.0
+2024,NH,Bydureon Bcise,Exenatide Microspheres,686.0,792610.03,151.0
+2024,NJ,Bydureon Bcise,Exenatide Microspheres,12815.0,14806460.66,2709.0
+2024,NM,Bydureon Bcise,Exenatide Microspheres,738.0,893381.14,196.0
+2024,NV,Bydureon Bcise,Exenatide Microspheres,954.0,1243268.48,252.0
+2024,NY,Bydureon Bcise,Exenatide Microspheres,8495.0,10815344.34,1812.0
+2024,OH,Bydureon Bcise,Exenatide Microspheres,8656.0,10682805.02,1802.0
+2024,OK,Bydureon Bcise,Exenatide Microspheres,1939.0,2110677.95,378.0
+2024,OR,Bydureon Bcise,Exenatide Microspheres,2703.0,3094091.02,550.0
+2024,PA,Bydureon Bcise,Exenatide Microspheres,4851.0,5841362.45,1148.0
+2024,RI,Bydureon Bcise,Exenatide Microspheres,367.0,392653.29,76.0
+2024,SC,Bydureon Bcise,Exenatide Microspheres,2831.0,3531207.29,619.0
+2024,SD,Bydureon Bcise,Exenatide Microspheres,508.0,592055.45,94.0
+2024,TN,Bydureon Bcise,Exenatide Microspheres,5124.0,5916178.2,1042.0
+2024,TX,Bydureon Bcise,Exenatide Microspheres,18424.0,26919321.59,4617.0
+2024,US,Bydureon Bcise,Exenatide Microspheres,178845.0,215268333.69,38039.0
+2024,UT,Bydureon Bcise,Exenatide Microspheres,1158.0,1316656.88,249.0
+2024,VA,Bydureon Bcise,Exenatide Microspheres,3626.0,4085742.95,753.0
+2024,VT,Bydureon Bcise,Exenatide Microspheres,428.0,450410.99,94.0
+2024,WA,Bydureon Bcise,Exenatide Microspheres,6025.0,6542656.24,1330.0
+2024,WI,Bydureon Bcise,Exenatide Microspheres,3865.0,4378312.93,794.0
+2024,WV,Bydureon Bcise,Exenatide Microspheres,1027.0,1018418.27,231.0
+2024,WY,Bydureon Bcise,Exenatide Microspheres,357.0,348512.25,64.0
+2024,AK,Byetta,Exenatide,12.0,16454.22,
+2024,AL,Byetta,Exenatide,102.0,170930.51,28.0
+2024,AR,Byetta,Exenatide,194.0,214130.2,55.0
+2024,AZ,Byetta,Exenatide,282.0,323905.35,89.0
+2024,CA,Byetta,Exenatide,668.0,867415.48,153.0
+2024,CO,Byetta,Exenatide,288.0,406392.95,88.0
+2024,CT,Byetta,Exenatide,130.0,194030.83,29.0
+2024,DC,Byetta,Exenatide,21.0,21540.63,
+2024,DE,Byetta,Exenatide,60.0,78188.18,13.0
+2024,FL,Byetta,Exenatide,662.0,882958.68,157.0
+2024,GA,Byetta,Exenatide,242.0,322707.41,61.0
+2024,HI,Byetta,Exenatide,21.0,34818.02,
+2024,IA,Byetta,Exenatide,111.0,138055.67,29.0
+2024,ID,Byetta,Exenatide,99.0,135964.38,24.0
+2024,IL,Byetta,Exenatide,327.0,411842.54,85.0
+2024,IN,Byetta,Exenatide,296.0,458853.6,74.0
+2024,KS,Byetta,Exenatide,81.0,99826.34,17.0
+2024,KY,Byetta,Exenatide,235.0,325810.74,74.0
+2024,LA,Byetta,Exenatide,131.0,170222.65,35.0
+2024,MA,Byetta,Exenatide,185.0,276695.58,50.0
+2024,MD,Byetta,Exenatide,112.0,190907.03,29.0
+2024,ME,Byetta,Exenatide,89.0,113575.7,23.0
+2024,MI,Byetta,Exenatide,565.0,888070.47,156.0
+2024,MN,Byetta,Exenatide,257.0,329087.03,57.0
+2024,MO,Byetta,Exenatide,504.0,578187.67,127.0
+2024,MS,Byetta,Exenatide,76.0,87778.51,18.0
+2024,MT,Byetta,Exenatide,26.0,28393.52,
+2024,NC,Byetta,Exenatide,358.0,456200.38,98.0
+2024,NE,Byetta,Exenatide,45.0,42086.61,
+2024,NH,Byetta,Exenatide,66.0,112098.66,18.0
+2024,NJ,Byetta,Exenatide,487.0,699453.19,130.0
+2024,NM,Byetta,Exenatide,81.0,115155.69,26.0
+2024,NV,Byetta,Exenatide,36.0,63943.94,14.0
+2024,NY,Byetta,Exenatide,623.0,892805.9,151.0
+2024,OH,Byetta,Exenatide,1034.0,1525162.55,279.0
+2024,OK,Byetta,Exenatide,113.0,115503.43,30.0
+2024,OR,Byetta,Exenatide,133.0,179413.61,38.0
+2024,PA,Byetta,Exenatide,381.0,537596.76,97.0
+2024,RI,Byetta,Exenatide,25.0,36295.04,
+2024,SC,Byetta,Exenatide,229.0,275146.13,55.0
+2024,TN,Byetta,Exenatide,378.0,428530.64,77.0
+2024,TX,Byetta,Exenatide,601.0,866620.46,183.0
+2024,US,Byetta,Exenatide,11706.0,15862661.99,3041.0
+2024,UT,Byetta,Exenatide,108.0,163109.87,43.0
+2024,VA,Byetta,Exenatide,235.0,319464.83,67.0
+2024,VT,Byetta,Exenatide,24.0,47037.71,
+2024,WA,Byetta,Exenatide,524.0,612937.45,162.0
+2024,WI,Byetta,Exenatide,345.0,460401.38,87.0
+2024,WV,Byetta,Exenatide,65.0,94734.17,18.0
+2024,WY,Byetta,Exenatide,13.0,10087.9,
+2024,AK,Liraglutide,Liraglutide,144.0,155951.38,68.0
+2024,AL,Liraglutide,Liraglutide,461.0,413723.3,212.0
+2024,AR,Liraglutide,Liraglutide,444.0,340710.91,183.0
+2024,AZ,Liraglutide,Liraglutide,981.0,856452.16,423.0
+2024,CA,Liraglutide,Liraglutide,20860.0,14115190.6,8197.0
+2024,CO,Liraglutide,Liraglutide,728.0,557094.48,279.0
+2024,CT,Liraglutide,Liraglutide,613.0,570447.83,244.0
+2024,DC,Liraglutide,Liraglutide,217.0,141666.62,103.0
+2024,DE,Liraglutide,Liraglutide,149.0,155860.59,73.0
+2024,FL,Liraglutide,Liraglutide,1389.0,1177415.01,607.0
+2024,GA,Liraglutide,Liraglutide,941.0,739947.08,385.0
+2024,HI,Liraglutide,Liraglutide,1584.0,1224297.08,451.0
+2024,IA,Liraglutide,Liraglutide,395.0,321194.97,147.0
+2024,ID,Liraglutide,Liraglutide,246.0,185915.25,99.0
+2024,IL,Liraglutide,Liraglutide,1343.0,1175704.48,619.0
+2024,IN,Liraglutide,Liraglutide,945.0,789043.57,388.0
+2024,KS,Liraglutide,Liraglutide,570.0,461539.33,208.0
+2024,KY,Liraglutide,Liraglutide,559.0,477703.31,224.0
+2024,LA,Liraglutide,Liraglutide,453.0,338701.22,198.0
+2024,MA,Liraglutide,Liraglutide,742.0,607645.42,324.0
+2024,MD,Liraglutide,Liraglutide,1473.0,1150384.78,629.0
+2024,ME,Liraglutide,Liraglutide,350.0,292797.99,143.0
+2024,MI,Liraglutide,Liraglutide,1825.0,1591386.91,756.0
+2024,MN,Liraglutide,Liraglutide,1713.0,1510688.05,683.0
+2024,MO,Liraglutide,Liraglutide,1052.0,808718.99,379.0
+2024,MS,Liraglutide,Liraglutide,275.0,220698.94,129.0
+2024,MT,Liraglutide,Liraglutide,168.0,125656.1,63.0
+2024,NC,Liraglutide,Liraglutide,1018.0,807663.01,416.0
+2024,ND,Liraglutide,Liraglutide,219.0,159998.52,81.0
+2024,NE,Liraglutide,Liraglutide,164.0,115357.46,61.0
+2024,NH,Liraglutide,Liraglutide,284.0,260724.23,113.0
+2024,NJ,Liraglutide,Liraglutide,1087.0,933485.12,432.0
+2024,NM,Liraglutide,Liraglutide,159.0,124200.39,70.0
+2024,NV,Liraglutide,Liraglutide,233.0,177122.51,107.0
+2024,NY,Liraglutide,Liraglutide,3315.0,3005165.68,1325.0
+2024,OH,Liraglutide,Liraglutide,2323.0,1780045.14,883.0
+2024,OK,Liraglutide,Liraglutide,432.0,325914.19,185.0
+2024,OR,Liraglutide,Liraglutide,1198.0,956346.52,461.0
+2024,PA,Liraglutide,Liraglutide,1986.0,1657936.81,838.0
+2024,RI,Liraglutide,Liraglutide,51.0,36315.28,23.0
+2024,SC,Liraglutide,Liraglutide,584.0,484459.81,233.0
+2024,SD,Liraglutide,Liraglutide,108.0,84518.96,40.0
+2024,TN,Liraglutide,Liraglutide,554.0,475267.23,237.0
+2024,TX,Liraglutide,Liraglutide,2000.0,1750091.28,875.0
+2024,US,Liraglutide,Liraglutide,62242.0,48084632.4,24400.0
+2024,UT,Liraglutide,Liraglutide,187.0,151786.38,98.0
+2024,VA,Liraglutide,Liraglutide,1920.0,1426685.42,766.0
+2024,VT,Liraglutide,Liraglutide,164.0,149269.05,56.0
+2024,WA,Liraglutide,Liraglutide,2589.0,1813006.03,935.0
+2024,WI,Liraglutide,Liraglutide,731.0,648627.04,320.0
+2024,WV,Liraglutide,Liraglutide,189.0,154179.47,91.0
+2024,WY,Liraglutide,Liraglutide,73.0,60919.7,31.0
+2024,AK,Mounjaro,Tirzepatide,6728.0,8645293.98,1205.0
+2024,AL,Mounjaro,Tirzepatide,175463.0,212612831.22,28948.0
+2024,AR,Mounjaro,Tirzepatide,74339.0,86830492.71,11884.0
+2024,AZ,Mounjaro,Tirzepatide,75575.0,97590975.88,14675.0
+2024,CA,Mounjaro,Tirzepatide,284575.0,339183636.48,50447.0
+2024,CO,Mounjaro,Tirzepatide,56369.0,72607680.51,10101.0
+2024,CT,Mounjaro,Tirzepatide,61351.0,79488592.56,11063.0
+2024,DC,Mounjaro,Tirzepatide,6221.0,8453501.77,1340.0
+2024,DE,Mounjaro,Tirzepatide,13541.0,18343046.26,2902.0
+2024,FL,Mounjaro,Tirzepatide,395239.0,494122272.14,72267.0
+2024,GA,Mounjaro,Tirzepatide,220657.0,274653837.33,38046.0
+2024,HI,Mounjaro,Tirzepatide,9737.0,14714476.14,2058.0
+2024,IA,Mounjaro,Tirzepatide,46737.0,54156086.4,8201.0
+2024,ID,Mounjaro,Tirzepatide,29113.0,33889630.98,5102.0
+2024,IL,Mounjaro,Tirzepatide,143036.0,177843168.33,27174.0
+2024,IN,Mounjaro,Tirzepatide,162641.0,208126524.23,28608.0
+2024,KS,Mounjaro,Tirzepatide,51799.0,60455553.07,8925.0
+2024,KY,Mounjaro,Tirzepatide,123099.0,143528079.59,21077.0
+2024,LA,Mounjaro,Tirzepatide,179182.0,217457889.98,29384.0
+2024,MA,Mounjaro,Tirzepatide,93292.0,113849610.1,17097.0
+2024,MD,Mounjaro,Tirzepatide,62354.0,84404091.78,12393.0
+2024,ME,Mounjaro,Tirzepatide,17751.0,21336102.34,3296.0
+2024,MI,Mounjaro,Tirzepatide,206141.0,255218739.93,37369.0
+2024,MN,Mounjaro,Tirzepatide,47892.0,58385922.15,9097.0
+2024,MO,Mounjaro,Tirzepatide,119903.0,146424207.46,20887.0
+2024,MS,Mounjaro,Tirzepatide,64364.0,80309921.44,11806.0
+2024,MT,Mounjaro,Tirzepatide,9437.0,11268891.22,1707.0
+2024,NC,Mounjaro,Tirzepatide,189404.0,232877869.37,33912.0
+2024,ND,Mounjaro,Tirzepatide,9431.0,10580233.72,1589.0
+2024,NE,Mounjaro,Tirzepatide,30751.0,35006632.76,5068.0
+2024,NH,Mounjaro,Tirzepatide,18783.0,23313891.16,3603.0
+2024,NJ,Mounjaro,Tirzepatide,123299.0,160234522.86,22843.0
+2024,NM,Mounjaro,Tirzepatide,23033.0,28800208.87,4607.0
+2024,NV,Mounjaro,Tirzepatide,42871.0,56486124.39,8129.0
+2024,NY,Mounjaro,Tirzepatide,303184.0,387144325.72,54615.0
+2024,OH,Mounjaro,Tirzepatide,178558.0,220699656.46,32330.0
+2024,OK,Mounjaro,Tirzepatide,97187.0,119321156.92,16522.0
+2024,OR,Mounjaro,Tirzepatide,29047.0,35581474.36,5584.0
+2024,PA,Mounjaro,Tirzepatide,190801.0,234457517.27,35740.0
+2024,RI,Mounjaro,Tirzepatide,8161.0,9345542.02,1592.0
+2024,SC,Mounjaro,Tirzepatide,124476.0,158435956.94,22261.0
+2024,SD,Mounjaro,Tirzepatide,14932.0,17198197.14,2552.0
+2024,TN,Mounjaro,Tirzepatide,164288.0,200925327.48,29478.0
+2024,TX,Mounjaro,Tirzepatide,491789.0,623959677.16,90686.0
+2024,US,Mounjaro,Tirzepatide,5103556.0,6334739184.5,894243.0
+2024,UT,Mounjaro,Tirzepatide,40962.0,49999863.4,7546.0
+2024,VA,Mounjaro,Tirzepatide,81396.0,102196591.53,15416.0
+2024,VT,Mounjaro,Tirzepatide,5528.0,6474454.4,1038.0
+2024,WA,Mounjaro,Tirzepatide,57341.0,72178537.78,10799.0
+2024,WI,Mounjaro,Tirzepatide,66322.0,81074132.26,11917.0
+2024,WV,Mounjaro,Tirzepatide,51121.0,66575876.64,9437.0
+2024,WY,Mounjaro,Tirzepatide,6263.0,7137201.9,1097.0
+2024,AK,Ozempic,Semaglutide,18103.0,23387990.77,3493.0
+2024,AL,Ozempic,Semaglutide,226792.0,273415560.44,43682.0
+2024,AR,Ozempic,Semaglutide,133113.0,148864746.12,24065.0
+2024,AZ,Ozempic,Semaglutide,174592.0,229298922.74,37348.0
+2024,CA,Ozempic,Semaglutide,1000639.0,1102991135.9,182601.0
+2024,CO,Ozempic,Semaglutide,98450.0,122179847.53,19699.0
+2024,CT,Ozempic,Semaglutide,138165.0,184115521.72,25910.0
+2024,DC,Ozempic,Semaglutide,16052.0,20877471.8,3443.0
+2024,DE,Ozempic,Semaglutide,33326.0,50494724.2,7514.0
+2024,FL,Ozempic,Semaglutide,721821.0,910516982.33,145040.0
+2024,GA,Ozempic,Semaglutide,360884.0,457732934.9,70154.0
+2024,HI,Ozempic,Semaglutide,31907.0,47919199.08,6850.0
+2024,IA,Ozempic,Semaglutide,126555.0,146579966.04,21439.0
+2024,ID,Ozempic,Semaglutide,57735.0,66909929.75,10757.0
+2024,IL,Ozempic,Semaglutide,337317.0,439015217.72,66633.0
+2024,IN,Ozempic,Semaglutide,259233.0,340500779.72,51227.0
+2024,KS,Ozempic,Semaglutide,101924.0,118025121.94,18218.0
+2024,KY,Ozempic,Semaglutide,212255.0,250857677.27,40006.0
+2024,LA,Ozempic,Semaglutide,212526.0,252142029.12,39642.0
+2024,MA,Ozempic,Semaglutide,199467.0,242621393.89,36878.0
+2024,MD,Ozempic,Semaglutide,138547.0,194225102.09,29242.0
+2024,ME,Ozempic,Semaglutide,45333.0,55960595.99,8902.0
+2024,MI,Ozempic,Semaglutide,296257.0,392396207.59,59414.0
+2024,MN,Ozempic,Semaglutide,153241.0,193603399.54,28448.0
+2024,MO,Ozempic,Semaglutide,230786.0,286998738.92,44045.0
+2024,MS,Ozempic,Semaglutide,127548.0,158380488.66,24310.0
+2024,MT,Ozempic,Semaglutide,30152.0,34887921.81,5465.0
+2024,NC,Ozempic,Semaglutide,417317.0,525688558.66,80101.0
+2024,ND,Ozempic,Semaglutide,29174.0,34152607.78,4818.0
+2024,NE,Ozempic,Semaglutide,59231.0,65675262.65,10136.0
+2024,NH,Ozempic,Semaglutide,36681.0,47288560.49,7628.0
+2024,NJ,Ozempic,Semaglutide,236628.0,318735159.7,47299.0
+2024,NM,Ozempic,Semaglutide,53566.0,63788540.14,10883.0
+2024,NV,Ozempic,Semaglutide,74038.0,99884924.58,16227.0
+2024,NY,Ozempic,Semaglutide,705203.0,903577010.22,132492.0
+2024,OH,Ozempic,Semaglutide,364795.0,457083383.39,69909.0
+2024,OK,Ozempic,Semaglutide,175885.0,202235708.98,31037.0
+2024,OR,Ozempic,Semaglutide,106117.0,127675081.48,20638.0
+2024,PA,Ozempic,Semaglutide,466393.0,573497947.91,87209.0
+2024,RI,Ozempic,Semaglutide,35399.0,38469731.02,6147.0
+2024,SC,Ozempic,Semaglutide,199460.0,257779160.25,40217.0
+2024,SD,Ozempic,Semaglutide,28912.0,32672215.89,4931.0
+2024,TN,Ozempic,Semaglutide,279548.0,348942264.13,56016.0
+2024,TX,Ozempic,Semaglutide,912298.0,1179916801.4,184703.0
+2024,US,Ozempic,Semaglutide,10413554.0,12965808790.0,1951892.0
+2024,UT,Ozempic,Semaglutide,47922.0,57908665.1,9839.0
+2024,VA,Ozempic,Semaglutide,202349.0,265246673.41,41109.0
+2024,VT,Ozempic,Semaglutide,20117.0,24409456.69,3802.0
+2024,WA,Ozempic,Semaglutide,170630.0,216173147.85,33653.0
+2024,WI,Ozempic,Semaglutide,157323.0,196097056.24,29666.0
+2024,WV,Ozempic,Semaglutide,93406.0,121505725.62,18375.0
+2024,WY,Ozempic,Semaglutide,13031.0,14947456.61,2369.0
+2024,AK,Rybelsus,Semaglutide,2252.0,3448208.94,548.0
+2024,AL,Rybelsus,Semaglutide,29619.0,43246493.7,7371.0
+2024,AR,Rybelsus,Semaglutide,8050.0,11057551.64,1983.0
+2024,AZ,Rybelsus,Semaglutide,16292.0,27416976.15,4778.0
+2024,CA,Rybelsus,Semaglutide,157307.0,229429082.82,39219.0
+2024,CO,Rybelsus,Semaglutide,8878.0,14127912.66,2366.0
+2024,CT,Rybelsus,Semaglutide,12842.0,21466881.58,3343.0
+2024,DC,Rybelsus,Semaglutide,1676.0,2720438.44,481.0
+2024,DE,Rybelsus,Semaglutide,4709.0,8196525.67,1336.0
+2024,FL,Rybelsus,Semaglutide,81349.0,130012444.82,22835.0
+2024,GA,Rybelsus,Semaglutide,49277.0,76618650.96,12785.0
+2024,HI,Rybelsus,Semaglutide,7973.0,14964164.77,2189.0
+2024,IA,Rybelsus,Semaglutide,10450.0,14312275.82,2256.0
+2024,ID,Rybelsus,Semaglutide,4576.0,6311084.47,1085.0
+2024,IL,Rybelsus,Semaglutide,49687.0,76774622.77,12724.0
+2024,IN,Rybelsus,Semaglutide,25682.0,39429128.56,6533.0
+2024,KS,Rybelsus,Semaglutide,9484.0,12349255.74,2067.0
+2024,KY,Rybelsus,Semaglutide,19485.0,27848682.64,4896.0
+2024,LA,Rybelsus,Semaglutide,18343.0,24832828.4,4417.0
+2024,MA,Rybelsus,Semaglutide,19192.0,28384943.57,4648.0
+2024,MD,Rybelsus,Semaglutide,18440.0,31814334.08,5146.0
+2024,ME,Rybelsus,Semaglutide,6364.0,9865052.67,1635.0
+2024,MI,Rybelsus,Semaglutide,35186.0,55899955.94,9226.0
+2024,MN,Rybelsus,Semaglutide,16547.0,24698907.36,3917.0
+2024,MO,Rybelsus,Semaglutide,21280.0,30008900.03,5107.0
+2024,MS,Rybelsus,Semaglutide,13407.0,18958430.04,3207.0
+2024,MT,Rybelsus,Semaglutide,2782.0,3866270.45,637.0
+2024,NC,Rybelsus,Semaglutide,61139.0,89084608.68,15150.0
+2024,ND,Rybelsus,Semaglutide,3002.0,3916926.11,605.0
+2024,NE,Rybelsus,Semaglutide,6460.0,8263114.93,1349.0
+2024,NH,Rybelsus,Semaglutide,4107.0,6107102.79,1082.0
+2024,NJ,Rybelsus,Semaglutide,34650.0,55371300.53,8811.0
+2024,NM,Rybelsus,Semaglutide,5923.0,9149535.52,1576.0
+2024,NV,Rybelsus,Semaglutide,9137.0,15382347.24,2717.0
+2024,NY,Rybelsus,Semaglutide,114732.0,171592220.81,26177.0
+2024,OH,Rybelsus,Semaglutide,38407.0,56777099.98,9636.0
+2024,OK,Rybelsus,Semaglutide,11357.0,16316639.17,2834.0
+2024,OR,Rybelsus,Semaglutide,8653.0,12901991.74,2227.0
+2024,PA,Rybelsus,Semaglutide,59346.0,82641577.78,13560.0
+2024,RI,Rybelsus,Semaglutide,4077.0,5216328.2,888.0
+2024,SC,Rybelsus,Semaglutide,25603.0,38532021.61,6631.0
+2024,SD,Rybelsus,Semaglutide,2406.0,3226952.45,525.0
+2024,TN,Rybelsus,Semaglutide,28805.0,43024797.9,7647.0
+2024,TX,Rybelsus,Semaglutide,101999.0,161526625.84,28093.0
+2024,US,Rybelsus,Semaglutide,1251182.0,1889261890.8,309850.0
+2024,UT,Rybelsus,Semaglutide,4358.0,6467540.58,1152.0
+2024,VA,Rybelsus,Semaglutide,24416.0,38191477.04,6534.0
+2024,VT,Rybelsus,Semaglutide,2394.0,3705929.11,572.0
+2024,WA,Rybelsus,Semaglutide,19358.0,29366995.63,4900.0
+2024,WI,Rybelsus,Semaglutide,15990.0,24370762.74,3886.0
+2024,WV,Rybelsus,Semaglutide,8544.0,13337682.03,2182.0
+2024,WY,Rybelsus,Semaglutide,1570.0,2159567.85,355.0
+2024,AK,Trulicity,Dulaglutide,5504.0,7249200.02,1095.0
+2024,AL,Trulicity,Dulaglutide,72663.0,87999953.0,13666.0
+2024,AR,Trulicity,Dulaglutide,30777.0,36279631.99,5614.0
+2024,AZ,Trulicity,Dulaglutide,88309.0,120977225.23,18528.0
+2024,CA,Trulicity,Dulaglutide,323595.0,402627637.76,60742.0
+2024,CO,Trulicity,Dulaglutide,59331.0,77270243.99,11683.0
+2024,CT,Trulicity,Dulaglutide,44587.0,60487244.51,8876.0
+2024,DC,Trulicity,Dulaglutide,8993.0,11869148.6,2001.0
+2024,DE,Trulicity,Dulaglutide,13396.0,20477624.43,3132.0
+2024,FL,Trulicity,Dulaglutide,215390.0,275091486.53,43450.0
+2024,GA,Trulicity,Dulaglutide,107749.0,140906790.58,21434.0
+2024,HI,Trulicity,Dulaglutide,11083.0,17398533.7,2463.0
+2024,IA,Trulicity,Dulaglutide,38602.0,44057319.7,6468.0
+2024,ID,Trulicity,Dulaglutide,22906.0,28373784.74,4247.0
+2024,IL,Trulicity,Dulaglutide,145277.0,182781333.93,28243.0
+2024,IN,Trulicity,Dulaglutide,94899.0,125684983.68,18875.0
+2024,KS,Trulicity,Dulaglutide,33671.0,39588474.85,6012.0
+2024,KY,Trulicity,Dulaglutide,66204.0,85046131.31,12728.0
+2024,LA,Trulicity,Dulaglutide,79327.0,96299680.56,14762.0
+2024,MA,Trulicity,Dulaglutide,194200.0,235943711.4,34187.0
+2024,MD,Trulicity,Dulaglutide,61638.0,86278354.63,13169.0
+2024,ME,Trulicity,Dulaglutide,30836.0,38977769.21,5722.0
+2024,MI,Trulicity,Dulaglutide,205468.0,268890838.71,39944.0
+2024,MN,Trulicity,Dulaglutide,65048.0,85287094.95,11868.0
+2024,MO,Trulicity,Dulaglutide,93311.0,115236289.72,17646.0
+2024,MS,Trulicity,Dulaglutide,35375.0,43335124.56,6823.0
+2024,MT,Trulicity,Dulaglutide,11833.0,13914281.49,2107.0
+2024,NC,Trulicity,Dulaglutide,138925.0,169631797.39,26222.0
+2024,ND,Trulicity,Dulaglutide,8671.0,9797899.09,1366.0
+2024,NE,Trulicity,Dulaglutide,26885.0,30276959.09,4549.0
+2024,NH,Trulicity,Dulaglutide,19061.0,25298563.8,3992.0
+2024,NJ,Trulicity,Dulaglutide,81322.0,111143898.74,16271.0
+2024,NM,Trulicity,Dulaglutide,32224.0,41192782.22,6325.0
+2024,NV,Trulicity,Dulaglutide,25223.0,35841753.61,5465.0
+2024,NY,Trulicity,Dulaglutide,307212.0,397648627.26,55937.0
+2024,OH,Trulicity,Dulaglutide,237414.0,292767331.96,44095.0
+2024,OK,Trulicity,Dulaglutide,57714.0,69601047.74,10780.0
+2024,OR,Trulicity,Dulaglutide,49160.0,61154936.76,9172.0
+2024,PA,Trulicity,Dulaglutide,269569.0,320586972.51,45941.0
+2024,RI,Trulicity,Dulaglutide,16702.0,18645906.19,3009.0
+2024,SC,Trulicity,Dulaglutide,66726.0,87608996.77,13945.0
+2024,SD,Trulicity,Dulaglutide,7689.0,8984201.1,1339.0
+2024,TN,Trulicity,Dulaglutide,87722.0,109591559.08,17050.0
+2024,TX,Trulicity,Dulaglutide,262491.0,368720519.64,56893.0
+2024,US,Trulicity,Dulaglutide,4303409.0,5452031863.5,788414.0
+2024,UT,Trulicity,Dulaglutide,33028.0,40828594.26,6163.0
+2024,VA,Trulicity,Dulaglutide,117120.0,143312973.24,21718.0
+2024,VT,Trulicity,Dulaglutide,11133.0,13359185.03,1966.0
+2024,WA,Trulicity,Dulaglutide,67371.0,86530693.83,13018.0
+2024,WI,Trulicity,Dulaglutide,118728.0,144029111.27,20313.0
+2024,WV,Trulicity,Dulaglutide,36933.0,47446832.57,7143.0
+2024,WY,Trulicity,Dulaglutide,5143.0,5980667.64,957.0
+2024,AK,Victoza,Liraglutide,630.0,713457.02,234.0
+2024,AL,Victoza,Liraglutide,3980.0,3776063.75,1394.0
+2024,AR,Victoza,Liraglutide,3235.0,2803736.43,1176.0
+2024,AZ,Victoza,Liraglutide,4080.0,4410299.45,1782.0
+2024,CA,Victoza,Liraglutide,48370.0,39117249.41,15494.0
+2024,CO,Victoza,Liraglutide,3435.0,3498105.0500000003,1338.0
+2024,CT,Victoza,Liraglutide,2378.0,2599313.24,938.0
+2024,DC,Victoza,Liraglutide,399.0,390743.9,185.0
+2024,DE,Victoza,Liraglutide,618.0,793992.95,265.0
+2024,FL,Victoza,Liraglutide,9275.0,9929813.77,3692.0
+2024,GA,Victoza,Liraglutide,6837.0,6635224.31,2476.0
+2024,HI,Victoza,Liraglutide,2177.0,1931003.24,780.0
+2024,IA,Victoza,Liraglutide,3685.0,3335913.33,1205.0
+2024,ID,Victoza,Liraglutide,1847.0,1683860.06,668.0
+2024,IL,Victoza,Liraglutide,10343.0,10941191.17,4133.0
+2024,IN,Victoza,Liraglutide,6385.0,7048829.3,2398.0
+2024,KS,Victoza,Liraglutide,3082.0,2980991.94,1109.0
+2024,KY,Victoza,Liraglutide,5497.0,5369164.51,2021.0
+2024,LA,Victoza,Liraglutide,3656.0,3426139.96,1379.0
+2024,MA,Victoza,Liraglutide,3357.0,3392749.9800000004,1302.0
+2024,MD,Victoza,Liraglutide,3202.0,3453479.74,1353.0
+2024,ME,Victoza,Liraglutide,1963.0,1934243.6199999999,746.0
+2024,MI,Victoza,Liraglutide,9492.0,10411131.6,3638.0
+2024,MN,Victoza,Liraglutide,11920.0,11253814.34,3908.0
+2024,MO,Victoza,Liraglutide,5916.0,5554798.609999999,2176.0
+2024,MS,Victoza,Liraglutide,4344.0,4127369.55,1569.0
+2024,MT,Victoza,Liraglutide,2216.0,2160751.67,791.0
+2024,NC,Victoza,Liraglutide,12807.0,12716385.8,4512.0
+2024,ND,Victoza,Liraglutide,1840.0,1664444.2999999998,529.0
+2024,NE,Victoza,Liraglutide,1394.0,1202507.5899999999,420.0
+2024,NH,Victoza,Liraglutide,1205.0,1366288.6,495.0
+2024,NJ,Victoza,Liraglutide,5460.0,5728418.01,1939.0
+2024,NM,Victoza,Liraglutide,2216.0,2039213.67,830.0
+2024,NV,Victoza,Liraglutide,1439.0,1656795.29,588.0
+2024,NY,Victoza,Liraglutide,13361.0,14126483.04,5012.0
+2024,OH,Victoza,Liraglutide,13353.0,13082024.440000001,5044.0
+2024,OK,Victoza,Liraglutide,3432.0,3255622.94,1193.0
+2024,OR,Victoza,Liraglutide,4947.0,4622316.41,1881.0
+2024,PA,Victoza,Liraglutide,14418.0,14638014.100000001,5189.0
+2024,RI,Victoza,Liraglutide,659.0,597622.97,211.0
+2024,SC,Victoza,Liraglutide,4077.0,4230360.54,1630.0
+2024,SD,Victoza,Liraglutide,977.0,914599.3200000001,300.0
+2024,TN,Victoza,Liraglutide,5481.0,5616733.18,2062.0
+2024,TX,Victoza,Liraglutide,12711.0,12817038.56,5065.0
+2024,US,Victoza,Liraglutide,289496.0,280809081.26,103843.0
+2024,UT,Victoza,Liraglutide,1312.0,1313942.8599999999,534.0
+2024,VA,Victoza,Liraglutide,7143.0,7202432.87,2886.0
+2024,VT,Victoza,Liraglutide,695.0,746602.71,268.0
+2024,WA,Victoza,Liraglutide,9190.0,8771845.36,3709.0
+2024,WI,Victoza,Liraglutide,5219.0,5135063.64,1910.0
+2024,WV,Victoza,Liraglutide,2813.0,2792962.0,1153.0
+2024,WY,Victoza,Liraglutide,485.0,451363.04,164.0
+2024,AK,Wegovy,Semaglutide,278.0,446976.61,75.0
+2024,AL,Wegovy,Semaglutide,2879.0,3966845.53,817.0
+2024,AR,Wegovy,Semaglutide,1784.0,2530686.76,489.0
+2024,AZ,Wegovy,Semaglutide,3154.0,4611039.07,865.0
+2024,CA,Wegovy,Semaglutide,18355.0,25749704.21,4721.0
+2024,CO,Wegovy,Semaglutide,2704.0,3902742.49,639.0
+2024,CT,Wegovy,Semaglutide,3061.0,4454996.32,778.0
+2024,DC,Wegovy,Semaglutide,310.0,449321.88,92.0
+2024,DE,Wegovy,Semaglutide,1007.0,1484184.47,264.0
+2024,FL,Wegovy,Semaglutide,12584.0,18081331.73,3350.0
+2024,GA,Wegovy,Semaglutide,5682.0,8157336.56,1538.0
+2024,HI,Wegovy,Semaglutide,569.0,839837.31,148.0
+2024,IA,Wegovy,Semaglutide,1767.0,2559684.03,432.0
+2024,ID,Wegovy,Semaglutide,754.0,1049538.35,212.0
+2024,IL,Wegovy,Semaglutide,9030.0,13076821.43,2256.0
+2024,IN,Wegovy,Semaglutide,4619.0,6660804.61,1284.0
+2024,KS,Wegovy,Semaglutide,1954.0,2741310.22,469.0
+2024,KY,Wegovy,Semaglutide,4858.0,6776975.4,1290.0
+2024,LA,Wegovy,Semaglutide,3371.0,4753405.48,937.0
+2024,MA,Wegovy,Semaglutide,11826.0,16764606.02,2913.0
+2024,MD,Wegovy,Semaglutide,2533.0,3674031.37,638.0
+2024,ME,Wegovy,Semaglutide,1425.0,2026129.42,350.0
+2024,MI,Wegovy,Semaglutide,6653.0,9357664.96,1533.0
+2024,MN,Wegovy,Semaglutide,5241.0,7609589.06,1212.0
+2024,MO,Wegovy,Semaglutide,4360.0,6215079.61,1142.0
+2024,MS,Wegovy,Semaglutide,2364.0,3349337.24,665.0
+2024,MT,Wegovy,Semaglutide,685.0,928917.43,161.0
+2024,NC,Wegovy,Semaglutide,9945.0,14094780.22,2667.0
+2024,ND,Wegovy,Semaglutide,373.0,524878.16,92.0
+2024,NE,Wegovy,Semaglutide,960.0,1322676.76,229.0
+2024,NH,Wegovy,Semaglutide,1560.0,2247657.23,412.0
+2024,NJ,Wegovy,Semaglutide,7847.0,11547888.35,1928.0
+2024,NM,Wegovy,Semaglutide,622.0,874503.49,160.0
+2024,NV,Wegovy,Semaglutide,998.0,1452523.37,277.0
+2024,NY,Wegovy,Semaglutide,17464.0,25297203.16,4179.0
+2024,OH,Wegovy,Semaglutide,7388.0,10428333.2,1887.0
+2024,OK,Wegovy,Semaglutide,1826.0,2635949.63,446.0
+2024,OR,Wegovy,Semaglutide,1331.0,1843254.81,365.0
+2024,PA,Wegovy,Semaglutide,13211.0,18239328.56,3226.0
+2024,RI,Wegovy,Semaglutide,1483.0,1973500.65,316.0
+2024,SC,Wegovy,Semaglutide,3195.0,4609093.54,850.0
+2024,SD,Wegovy,Semaglutide,515.0,732158.51,108.0
+2024,TN,Wegovy,Semaglutide,5279.0,7473475.76,1417.0
+2024,TX,Wegovy,Semaglutide,9114.0,13081350.99,2523.0
+2024,US,Wegovy,Semaglutide,211490.0,301160733.76,52936.0
+2024,UT,Wegovy,Semaglutide,573.0,824845.59,153.0
+2024,VA,Wegovy,Semaglutide,5489.0,7781622.19,1414.0
+2024,VT,Wegovy,Semaglutide,582.0,798700.56,141.0
+2024,WA,Wegovy,Semaglutide,3434.0,4818829.38,852.0
+2024,WI,Wegovy,Semaglutide,3218.0,4549552.19,843.0
+2024,WV,Wegovy,Semaglutide,993.0,1403152.91,245.0
+2024,WY,Wegovy,Semaglutide,181.0,246421.61,45.0
+2024,CA,Zepbound,Tirzepatide,15.0,17997.75,15.0
+2024,FL,Zepbound,Tirzepatide,27.0,28695.4,15.0
+2024,IN,Zepbound,Tirzepatide,14.0,16506.25,12.0
+2024,MA,Zepbound,Tirzepatide,20.0,26482.28,16.0
+2024,MN,Zepbound,Tirzepatide,12.0,16276.29,
+2024,NH,Zepbound,Tirzepatide,13.0,15919.5,
+2024,NJ,Zepbound,Tirzepatide,14.0,14056.58,14.0
+2024,NY,Zepbound,Tirzepatide,20.0,24417.09,18.0
+2024,PA,Zepbound,Tirzepatide,19.0,20085.69,17.0
+2024,RI,Zepbound,Tirzepatide,93.0,95460.37,20.0
+2024,US,Zepbound,Tirzepatide,353.0,387343.45,245.0
